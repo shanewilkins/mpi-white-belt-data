@@ -1,0 +1,48 @@
+base_seed: 20260830
+calendar_year_seed: 20270000
+replications: 100
+calendar_weeks: 52
+parameters:
+  operating_minutes: 690.0
+  arrival_window_minutes: 240.0
+  mean_interarrival_minutes: 6.4
+  policy_cutoff_minute: 120.0
+  promised_ready_minute: 600.0
+  employee_capacity: 2
+  washer_capacity: 6
+  dryer_capacity: 6
+  folder_capacity: 2
+  washer_nominal_capacity_lb: 30.0
+  washer_planned_load_lb: 24.0
+  requires_separate_wash_probability: 0.62
+  batch_order_threshold: 3
+  batch_max_wait_minutes: 60.0
+  notification_threshold: 4
+  notification_max_wait_minutes: 45.0
+  pull_wip_limit: 12
+  duration_cv: 0.14
+  rework_probability: 0.06
+  current_wash_setup_low: 1.0
+  current_wash_setup_high: 2.0
+  future_wash_setup_low: 0.25
+  future_wash_setup_high: 0.55
+  dry_transfer_minutes_per_load: 0.65
+  fold_packaging_setup_minutes: 0.5
+  staging_share_of_final_service: 0.75
+scenarios:
+- name: current_batch
+  release_policy: serial_batch
+  notification_policy: batch
+  setup_policy: shared_jug
+- name: pull_only
+  release_policy: pull
+  notification_policy: batch
+  setup_policy: shared_jug
+- name: pull_immediate_notify
+  release_policy: pull
+  notification_policy: immediate
+  setup_policy: shared_jug
+- name: future_pull_5s
+  release_policy: pull
+  notification_policy: immediate
+  setup_policy: point_of_use

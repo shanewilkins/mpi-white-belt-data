@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "release_id": "white-belt-data-pilot-2026-11-14",
+  "package_version": "0.1.0.dev2",
+  "status": "local migration candidate; not a published release",
+  "python": "3.15.2",
+  "case_ids": [
+    "dmv",
+    "washnfold"
+  ],
+  "dataset": {
+    "washnfold": {
+      "version": "1.0.0",
+      "manifest_sha256": "7a66838e43f2a847f6df19f3e8e11f28d32a12883b380d44827a2be84e1bace8"
+    }
+  },
+  "simulation_sha256": {
+    "src/mpi_white_belt_data/cases/washnfold/model/simulation.py": "6fc1ce1d7af49407fb81e7f1f4e8b7dccf88023dd9c538057a9a2f24507a4fdd",
+    "src/mpi_white_belt_data/cases/dmv/model/dmv_des.py": "cbe34ee667eecab4fd17f370ee28dbc92a211383436d59e2c71d5473ffc9bb8c",
+    "src/mpi_white_belt_data/cases/dmv/model/kingman.py": "538314b859b489aabf4e1e5b3fa5670c7106a4a599de16e1ce859169fc3c77f6"
+  }
+}

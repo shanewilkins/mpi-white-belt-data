@@ -1,0 +1,1633 @@
+case_id,load_id,activity,lifecycle,timestamp_minute,quantity_lb,requires_separate_wash,load_count,resource,queue_length,scenario,simulation_run,occurrence
+WNF-001,,Order,arrival,9.101386842760585,20.29334367536841,True,2,customer,0,current_batch,91,1
+WNF-001,,Drop-off and ticket,queue_enter,9.101386842760585,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Drop-off and ticket,setup_start,9.101386842760585,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Drop-off and ticket,work_start,9.101386842760585,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-002,,Order,arrival,10.917061174530389,19.352212964394838,True,2,customer,0,current_batch,91,1
+WNF-002,,Drop-off and ticket,queue_enter,10.917061174530389,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,,Drop-off and ticket,setup_start,10.917061174530389,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,,Drop-off and ticket,work_start,10.917061174530389,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-001,,Drop-off and ticket,work_end,11.788583073081085,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Sort and tag,queue_enter,11.788583073081085,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Sort and tag,setup_start,11.788583073081085,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Sort and tag,work_start,11.788583073081085,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-003,,Order,arrival,12.14729932424561,12.816591044213299,True,2,customer,0,current_batch,91,1
+WNF-003,,Drop-off and ticket,queue_enter,12.14729932424561,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-002,,Drop-off and ticket,work_end,13.43473967154808,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,,Sort and tag,queue_enter,13.43473967154808,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-003,,Drop-off and ticket,setup_start,13.43473967154808,12.816591044213299,True,2,employee,1,current_batch,91,1
+WNF-003,,Drop-off and ticket,work_start,13.43473967154808,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-001,,Sort and tag,work_end,15.90155349223535,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,L1,Wash,queue_enter,15.90155349223535,20.29334367536841,True,2,washer,0,current_batch,91,1
+WNF-001,L2,Wash,queue_enter,15.90155349223535,20.29334367536841,True,2,washer,0,current_batch,91,1
+WNF-001,,Wash release control,queue_enter,15.90155349223535,20.29334367536841,True,2,batch_gate,0,current_batch,91,1
+WNF-002,,Sort and tag,setup_start,15.90155349223535,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,,Sort and tag,work_start,15.90155349223535,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-003,,Drop-off and ticket,work_end,16.605813086651757,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,,Sort and tag,queue_enter,16.605813086651757,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,,Sort and tag,setup_start,16.605813086651757,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,,Sort and tag,work_start,16.605813086651757,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-002,,Sort and tag,work_end,20.708631018052703,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,L1,Wash,queue_enter,20.708631018052703,19.352212964394838,True,2,washer,0,current_batch,91,1
+WNF-002,L2,Wash,queue_enter,20.708631018052703,19.352212964394838,True,2,washer,0,current_batch,91,1
+WNF-002,,Wash release control,queue_enter,20.708631018052703,19.352212964394838,True,2,batch_gate,0,current_batch,91,1
+WNF-003,,Sort and tag,work_end,21.51453845532762,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,L1,Wash,queue_enter,21.51453845532762,12.816591044213299,True,2,washer,0,current_batch,91,1
+WNF-003,L2,Wash,queue_enter,21.51453845532762,12.816591044213299,True,2,washer,0,current_batch,91,1
+WNF-003,,Wash release control,queue_enter,21.51453845532762,12.816591044213299,True,2,batch_gate,0,current_batch,91,1
+WNF-001,,Wash release control,release,21.51453845532762,20.29334367536841,True,2,batch_gate,0,current_batch,91,1
+WNF-001,,Order,production_release,21.51453845532762,20.29334367536841,True,2,control,0,current_batch,91,1
+WNF-002,,Wash release control,release,21.51453845532762,19.352212964394838,True,2,batch_gate,0,current_batch,91,1
+WNF-002,,Order,production_release,21.51453845532762,19.352212964394838,True,2,control,0,current_batch,91,1
+WNF-003,,Wash release control,release,21.51453845532762,12.816591044213299,True,2,batch_gate,0,current_batch,91,1
+WNF-003,,Order,production_release,21.51453845532762,12.816591044213299,True,2,control,0,current_batch,91,1
+WNF-001,L1,Wash,setup_start,21.51453845532762,20.29334367536841,True,2,washer,0,current_batch,91,1
+WNF-002,L1,Wash,setup_start,21.51453845532762,19.352212964394838,True,2,washer,0,current_batch,91,1
+WNF-001,L1,Wash,work_start,22.721855572909334,20.29334367536841,True,2,washer,0,current_batch,91,1
+WNF-001,L2,Wash,setup_start,22.721855572909334,20.29334367536841,True,2,washer,0,current_batch,91,1
+WNF-002,L1,Wash,work_start,23.356154420450487,19.352212964394838,True,2,washer,0,current_batch,91,1
+WNF-002,L2,Wash,setup_start,23.356154420450487,19.352212964394838,True,2,washer,0,current_batch,91,1
+WNF-001,L2,Wash,work_start,23.929172690491047,20.29334367536841,True,2,washer,0,current_batch,91,1
+WNF-003,L1,Wash,setup_start,23.929172690491047,12.816591044213299,True,2,washer,0,current_batch,91,1
+WNF-003,L1,Wash,work_start,25.128707773137254,12.816591044213299,True,2,washer,0,current_batch,91,1
+WNF-003,L2,Wash,setup_start,25.128707773137254,12.816591044213299,True,2,washer,0,current_batch,91,1
+WNF-002,L2,Wash,work_start,25.197770385573353,19.352212964394838,True,2,washer,0,current_batch,91,1
+WNF-003,L2,Wash,work_start,26.32824285578346,12.816591044213299,True,2,washer,0,current_batch,91,1
+WNF-004,,Order,arrival,31.826438998987555,28.69957309234086,False,2,customer,0,current_batch,91,1
+WNF-004,,Drop-off and ticket,queue_enter,31.826438998987555,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Drop-off and ticket,setup_start,31.826438998987555,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Drop-off and ticket,work_start,31.826438998987555,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-005,,Order,arrival,33.68055768437799,23.29462364550411,True,2,customer,0,current_batch,91,1
+WNF-005,,Drop-off and ticket,queue_enter,33.68055768437799,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Drop-off and ticket,setup_start,33.68055768437799,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Drop-off and ticket,work_start,33.68055768437799,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-004,,Drop-off and ticket,work_end,35.34223445907541,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Sort and tag,queue_enter,35.34223445907541,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Sort and tag,setup_start,35.34223445907541,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Sort and tag,work_start,35.34223445907541,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-005,,Drop-off and ticket,work_end,36.68478019028969,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Sort and tag,queue_enter,36.68478019028969,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Sort and tag,setup_start,36.68478019028969,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Sort and tag,work_start,36.68478019028969,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-004,,Sort and tag,work_end,40.60185353634361,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,L1,Wash,queue_enter,40.60185353634361,28.69957309234086,False,2,washer,0,current_batch,91,1
+WNF-004,L2,Wash,queue_enter,40.60185353634361,28.69957309234086,False,2,washer,0,current_batch,91,1
+WNF-004,,Wash release control,queue_enter,40.60185353634361,28.69957309234086,False,2,batch_gate,0,current_batch,91,1
+WNF-005,,Sort and tag,work_end,41.73931195396991,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,L1,Wash,queue_enter,41.73931195396991,23.29462364550411,True,2,washer,0,current_batch,91,1
+WNF-005,L2,Wash,queue_enter,41.73931195396991,23.29462364550411,True,2,washer,0,current_batch,91,1
+WNF-005,,Wash release control,queue_enter,41.73931195396991,23.29462364550411,True,2,batch_gate,0,current_batch,91,1
+WNF-006,,Order,arrival,44.091475434703405,14.452041779345272,False,1,customer,0,current_batch,91,1
+WNF-006,,Drop-off and ticket,queue_enter,44.091475434703405,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Drop-off and ticket,setup_start,44.091475434703405,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Drop-off and ticket,work_start,44.091475434703405,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Drop-off and ticket,work_end,47.36381759321751,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Sort and tag,queue_enter,47.36381759321751,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Sort and tag,setup_start,47.36381759321751,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Sort and tag,work_start,47.36381759321751,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-007,,Order,arrival,47.836139286596435,17.602293802530834,False,1,customer,0,current_batch,91,1
+WNF-007,,Drop-off and ticket,queue_enter,47.836139286596435,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Drop-off and ticket,setup_start,47.836139286596435,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Drop-off and ticket,work_start,47.836139286596435,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Drop-off and ticket,work_end,50.06399458653189,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Sort and tag,queue_enter,50.06399458653189,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Sort and tag,setup_start,50.06399458653189,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Sort and tag,work_start,50.06399458653189,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-006,,Sort and tag,work_end,52.3377038994989,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,L1,Wash,queue_enter,52.3377038994989,14.452041779345272,False,1,washer,0,current_batch,91,1
+WNF-006,,Wash release control,queue_enter,52.3377038994989,14.452041779345272,False,1,batch_gate,0,current_batch,91,1
+WNF-008,,Order,arrival,52.84633948663601,16.19887820930965,True,2,customer,0,current_batch,91,1
+WNF-008,,Drop-off and ticket,queue_enter,52.84633948663601,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Drop-off and ticket,setup_start,52.84633948663601,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Drop-off and ticket,work_start,52.84633948663601,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-003,L1,Wash,work_end,55.11030764787462,12.816591044213299,True,2,washer,0,current_batch,91,1
+WNF-007,,Sort and tag,work_end,55.28733849990503,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,L1,Wash,queue_enter,55.28733849990503,17.602293802530834,False,1,washer,0,current_batch,91,1
+WNF-007,,Wash release control,queue_enter,55.28733849990503,17.602293802530834,False,1,batch_gate,0,current_batch,91,1
+WNF-008,,Drop-off and ticket,work_end,55.85430358606534,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Sort and tag,queue_enter,55.85430358606534,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Sort and tag,setup_start,55.85430358606534,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Sort and tag,work_start,55.85430358606534,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-002,L1,Wash,work_end,56.12512318957671,19.352212964394838,True,2,washer,0,current_batch,91,1
+WNF-003,L2,Wash,work_end,56.30984273052083,12.816591044213299,True,2,washer,0,current_batch,91,1
+WNF-003,L1,Dry,queue_enter,56.30984273052083,12.816591044213299,True,2,dryer,0,current_batch,91,1
+WNF-003,L2,Dry,queue_enter,56.30984273052083,12.816591044213299,True,2,dryer,0,current_batch,91,1
+WNF-003,L1,Dry,setup_start,56.30984273052083,12.816591044213299,True,2,dryer,0,current_batch,91,1
+WNF-003,L1,Dry,work_start,56.959842730520826,12.816591044213299,True,2,dryer,0,current_batch,91,1
+WNF-003,L2,Dry,setup_start,56.959842730520826,12.816591044213299,True,2,dryer,0,current_batch,91,1
+WNF-003,L2,Dry,work_start,57.609842730520825,12.816591044213299,True,2,dryer,0,current_batch,91,1
+WNF-001,L1,Wash,work_end,57.66114997845912,20.29334367536841,True,2,washer,0,current_batch,91,1
+WNF-002,L2,Wash,work_end,57.96673915469958,19.352212964394838,True,2,washer,0,current_batch,91,1
+WNF-002,L1,Dry,queue_enter,57.96673915469958,19.352212964394838,True,2,dryer,0,current_batch,91,1
+WNF-002,L2,Dry,queue_enter,57.96673915469958,19.352212964394838,True,2,dryer,0,current_batch,91,1
+WNF-002,L1,Dry,setup_start,57.96673915469958,19.352212964394838,True,2,dryer,0,current_batch,91,1
+WNF-002,L1,Dry,work_start,58.61673915469958,19.352212964394838,True,2,dryer,0,current_batch,91,1
+WNF-002,L2,Dry,setup_start,58.61673915469958,19.352212964394838,True,2,dryer,0,current_batch,91,1
+WNF-001,L2,Wash,work_end,58.86846709604083,20.29334367536841,True,2,washer,0,current_batch,91,1
+WNF-001,L1,Dry,queue_enter,58.86846709604083,20.29334367536841,True,2,dryer,0,current_batch,91,1
+WNF-001,L2,Dry,queue_enter,58.86846709604083,20.29334367536841,True,2,dryer,0,current_batch,91,1
+WNF-002,L2,Dry,work_start,59.26673915469958,19.352212964394838,True,2,dryer,0,current_batch,91,1
+WNF-001,L1,Dry,setup_start,59.26673915469958,20.29334367536841,True,2,dryer,0,current_batch,91,1
+WNF-008,,Sort and tag,work_end,59.508796017341275,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,L1,Wash,queue_enter,59.508796017341275,16.19887820930965,True,2,washer,0,current_batch,91,1
+WNF-008,L2,Wash,queue_enter,59.508796017341275,16.19887820930965,True,2,washer,0,current_batch,91,1
+WNF-008,,Wash release control,queue_enter,59.508796017341275,16.19887820930965,True,2,batch_gate,0,current_batch,91,1
+WNF-001,L1,Dry,work_start,59.91673915469958,20.29334367536841,True,2,dryer,0,current_batch,91,1
+WNF-001,L2,Dry,setup_start,59.91673915469958,20.29334367536841,True,2,dryer,0,current_batch,91,1
+WNF-009,,Order,arrival,60.29466931709107,18.052507658827015,True,2,customer,0,current_batch,91,1
+WNF-009,,Drop-off and ticket,queue_enter,60.29466931709107,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Drop-off and ticket,setup_start,60.29466931709107,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Drop-off and ticket,work_start,60.29466931709107,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-001,L2,Dry,work_start,60.566739154699576,20.29334367536841,True,2,dryer,0,current_batch,91,1
+WNF-010,,Order,arrival,61.18174681726346,14.984894733250277,True,2,customer,0,current_batch,91,1
+WNF-010,,Drop-off and ticket,queue_enter,61.18174681726346,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Drop-off and ticket,setup_start,61.18174681726346,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Drop-off and ticket,work_start,61.18174681726346,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-011,,Order,arrival,62.10792578946502,21.003302051201818,False,1,customer,0,current_batch,91,1
+WNF-011,,Drop-off and ticket,queue_enter,62.10792578946502,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-009,,Drop-off and ticket,work_end,63.51772033613485,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Sort and tag,queue_enter,63.51772033613485,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-011,,Drop-off and ticket,setup_start,63.51772033613485,21.003302051201818,False,1,employee,1,current_batch,91,1
+WNF-011,,Drop-off and ticket,work_start,63.51772033613485,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-012,,Order,arrival,63.64573455326727,13.359522320595545,False,1,customer,0,current_batch,91,1
+WNF-012,,Drop-off and ticket,queue_enter,63.64573455326727,13.359522320595545,False,1,employee,1,current_batch,91,1
+WNF-010,,Drop-off and ticket,work_end,63.87115180700134,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Sort and tag,queue_enter,63.87115180700134,14.984894733250277,True,2,employee,1,current_batch,91,1
+WNF-009,,Sort and tag,setup_start,63.87115180700134,18.052507658827015,True,2,employee,2,current_batch,91,1
+WNF-009,,Sort and tag,work_start,63.87115180700134,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-011,,Drop-off and ticket,work_end,66.39239318747335,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-011,,Sort and tag,queue_enter,66.39239318747335,21.003302051201818,False,1,employee,1,current_batch,91,1
+WNF-012,,Drop-off and ticket,setup_start,66.39239318747335,13.359522320595545,False,1,employee,2,current_batch,91,1
+WNF-012,,Drop-off and ticket,work_start,66.39239318747335,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-009,,Sort and tag,work_end,67.60313574098244,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,L1,Wash,queue_enter,67.60313574098244,18.052507658827015,True,2,washer,0,current_batch,91,1
+WNF-009,L2,Wash,queue_enter,67.60313574098244,18.052507658827015,True,2,washer,0,current_batch,91,1
+WNF-009,,Wash release control,queue_enter,67.60313574098244,18.052507658827015,True,2,batch_gate,0,current_batch,91,1
+WNF-010,,Sort and tag,setup_start,67.60313574098244,14.984894733250277,True,2,employee,1,current_batch,91,1
+WNF-010,,Sort and tag,work_start,67.60313574098244,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-012,,Drop-off and ticket,work_end,69.57561973310862,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-012,,Sort and tag,queue_enter,69.57561973310862,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-011,,Sort and tag,setup_start,69.57561973310862,21.003302051201818,False,1,employee,1,current_batch,91,1
+WNF-011,,Sort and tag,work_start,69.57561973310862,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-010,,Sort and tag,work_end,73.19897107740857,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,L1,Wash,queue_enter,73.19897107740857,14.984894733250277,True,2,washer,0,current_batch,91,1
+WNF-010,L2,Wash,queue_enter,73.19897107740857,14.984894733250277,True,2,washer,0,current_batch,91,1
+WNF-010,,Wash release control,queue_enter,73.19897107740857,14.984894733250277,True,2,batch_gate,0,current_batch,91,1
+WNF-012,,Sort and tag,setup_start,73.19897107740857,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-012,,Sort and tag,work_start,73.19897107740857,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-011,,Sort and tag,work_end,73.93560302199113,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-011,L1,Wash,queue_enter,73.93560302199113,21.003302051201818,False,1,washer,0,current_batch,91,1
+WNF-011,,Wash release control,queue_enter,73.93560302199113,21.003302051201818,False,1,batch_gate,0,current_batch,91,1
+WNF-013,,Order,arrival,75.25030640730566,39.512242052779804,False,2,customer,0,current_batch,91,1
+WNF-013,,Drop-off and ticket,queue_enter,75.25030640730566,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Drop-off and ticket,setup_start,75.25030640730566,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Drop-off and ticket,work_start,75.25030640730566,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-012,,Sort and tag,work_end,78.19192041944942,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-012,L1,Wash,queue_enter,78.19192041944942,13.359522320595545,False,1,washer,0,current_batch,91,1
+WNF-012,,Wash release control,queue_enter,78.19192041944942,13.359522320595545,False,1,batch_gate,0,current_batch,91,1
+WNF-014,,Order,arrival,78.21830254789967,29.824743956155157,True,2,customer,0,current_batch,91,1
+WNF-014,,Drop-off and ticket,queue_enter,78.21830254789967,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Drop-off and ticket,setup_start,78.21830254789967,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Drop-off and ticket,work_start,78.21830254789967,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-013,,Drop-off and ticket,work_end,78.78890865699954,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Sort and tag,queue_enter,78.78890865699954,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Sort and tag,setup_start,78.78890865699954,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Sort and tag,work_start,78.78890865699954,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-014,,Drop-off and ticket,work_end,80.83747258679172,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Sort and tag,queue_enter,80.83747258679172,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Sort and tag,setup_start,80.83747258679172,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Sort and tag,work_start,80.83747258679172,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-015,,Order,arrival,81.0251219274679,19.865064130961194,False,1,customer,0,current_batch,91,1
+WNF-015,,Drop-off and ticket,queue_enter,81.0251219274679,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-013,,Sort and tag,work_end,84.10433536248368,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,L1,Wash,queue_enter,84.10433536248368,39.512242052779804,False,2,washer,0,current_batch,91,1
+WNF-013,L2,Wash,queue_enter,84.10433536248368,39.512242052779804,False,2,washer,0,current_batch,91,1
+WNF-013,,Wash release control,queue_enter,84.10433536248368,39.512242052779804,False,2,batch_gate,0,current_batch,91,1
+WNF-015,,Drop-off and ticket,setup_start,84.10433536248368,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Drop-off and ticket,work_start,84.10433536248368,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-014,,Sort and tag,work_end,84.76484500881043,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,L1,Wash,queue_enter,84.76484500881043,29.824743956155157,True,2,washer,0,current_batch,91,1
+WNF-014,L2,Wash,queue_enter,84.76484500881043,29.824743956155157,True,2,washer,0,current_batch,91,1
+WNF-014,,Wash release control,queue_enter,84.76484500881043,29.824743956155157,True,2,batch_gate,0,current_batch,91,1
+WNF-015,,Drop-off and ticket,work_end,86.92894440785436,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Sort and tag,queue_enter,86.92894440785436,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Sort and tag,setup_start,86.92894440785436,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Sort and tag,work_start,86.92894440785436,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-016,,Order,arrival,88.04017826708426,14.38328894352393,False,1,customer,0,current_batch,91,1
+WNF-016,,Drop-off and ticket,queue_enter,88.04017826708426,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Drop-off and ticket,setup_start,88.04017826708426,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Drop-off and ticket,work_start,88.04017826708426,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-017,,Order,arrival,89.73623610006558,20.930879260961984,True,2,customer,0,current_batch,91,1
+WNF-017,,Drop-off and ticket,queue_enter,89.73623610006558,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-016,,Drop-off and ticket,work_end,91.15626943266146,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Sort and tag,queue_enter,91.15626943266146,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-017,,Drop-off and ticket,setup_start,91.15626943266146,20.930879260961984,True,2,employee,1,current_batch,91,1
+WNF-017,,Drop-off and ticket,work_start,91.15626943266146,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-015,,Sort and tag,work_end,91.28824548928398,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,L1,Wash,queue_enter,91.28824548928398,19.865064130961194,False,1,washer,0,current_batch,91,1
+WNF-015,,Wash release control,queue_enter,91.28824548928398,19.865064130961194,False,1,batch_gate,0,current_batch,91,1
+WNF-016,,Sort and tag,setup_start,91.28824548928398,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Sort and tag,work_start,91.28824548928398,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-017,,Drop-off and ticket,work_end,93.8040500913687,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Sort and tag,queue_enter,93.8040500913687,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Sort and tag,setup_start,93.8040500913687,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Sort and tag,work_start,93.8040500913687,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-016,,Sort and tag,work_end,95.71067654689921,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,L1,Wash,queue_enter,95.71067654689921,14.38328894352393,False,1,washer,0,current_batch,91,1
+WNF-016,,Wash release control,queue_enter,95.71067654689921,14.38328894352393,False,1,batch_gate,0,current_batch,91,1
+WNF-018,,Order,arrival,97.36469934539342,14.511636207934467,False,1,customer,0,current_batch,91,1
+WNF-018,,Drop-off and ticket,queue_enter,97.36469934539342,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Drop-off and ticket,setup_start,97.36469934539342,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Drop-off and ticket,work_start,97.36469934539342,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-017,,Sort and tag,work_end,99.43043252568161,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,L1,Wash,queue_enter,99.43043252568161,20.930879260961984,True,2,washer,0,current_batch,91,1
+WNF-017,L2,Wash,queue_enter,99.43043252568161,20.930879260961984,True,2,washer,0,current_batch,91,1
+WNF-017,,Wash release control,queue_enter,99.43043252568161,20.930879260961984,True,2,batch_gate,0,current_batch,91,1
+WNF-019,,Order,arrival,99.97484274403892,16.58513589023551,True,2,customer,0,current_batch,91,1
+WNF-019,,Drop-off and ticket,queue_enter,99.97484274403892,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Drop-off and ticket,setup_start,99.97484274403892,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Drop-off and ticket,work_start,99.97484274403892,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-018,,Drop-off and ticket,work_end,100.50817766749788,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Sort and tag,queue_enter,100.50817766749788,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Sort and tag,setup_start,100.50817766749788,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Sort and tag,work_start,100.50817766749788,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-020,,Order,arrival,103.14861221374356,23.853403877711127,False,1,customer,0,current_batch,91,1
+WNF-020,,Drop-off and ticket,queue_enter,103.14861221374356,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-019,,Drop-off and ticket,work_end,103.36913901753898,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Sort and tag,queue_enter,103.36913901753898,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-020,,Drop-off and ticket,setup_start,103.36913901753898,23.853403877711127,False,1,employee,1,current_batch,91,1
+WNF-020,,Drop-off and ticket,work_start,103.36913901753898,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-002,L1,Dry,work_end,103.68141707225007,19.352212964394838,True,2,dryer,0,current_batch,91,1
+WNF-001,L1,Dry,work_end,104.07823244538504,20.29334367536841,True,2,dryer,0,current_batch,91,1
+WNF-002,L2,Dry,work_end,104.33141707225008,19.352212964394838,True,2,dryer,0,current_batch,91,1
+WNF-002,,Fold and package,queue_enter,104.33141707225008,19.352212964394838,True,2,employee,1,current_batch,91,1
+WNF-001,L2,Dry,work_end,104.72823244538503,20.29334367536841,True,2,dryer,0,current_batch,91,1
+WNF-001,,Fold and package,queue_enter,104.72823244538503,20.29334367536841,True,2,employee,2,current_batch,91,1
+WNF-018,,Sort and tag,work_end,105.39100179430187,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,L1,Wash,queue_enter,105.39100179430187,14.511636207934467,False,1,washer,0,current_batch,91,1
+WNF-018,,Wash release control,queue_enter,105.39100179430187,14.511636207934467,False,1,batch_gate,0,current_batch,91,1
+WNF-019,,Sort and tag,setup_start,105.39100179430187,16.58513589023551,True,2,employee,2,current_batch,91,1
+WNF-019,,Sort and tag,work_start,105.39100179430187,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-020,,Drop-off and ticket,work_end,106.3952294438969,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,,Sort and tag,queue_enter,106.3952294438969,23.853403877711127,False,1,employee,1,current_batch,91,1
+WNF-002,,Fold and package,setup_start,106.3952294438969,19.352212964394838,True,2,employee,2,current_batch,91,1
+WNF-002,,Fold and package,work_start,106.8952294438969,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-003,L1,Dry,work_end,108.49622085486646,12.816591044213299,True,2,dryer,0,current_batch,91,1
+WNF-003,L2,Dry,work_end,109.14622085486647,12.816591044213299,True,2,dryer,0,current_batch,91,1
+WNF-003,,Fold and package,queue_enter,109.14622085486647,12.816591044213299,True,2,employee,2,current_batch,91,1
+WNF-004,,Wash release control,release,109.14622085486647,28.69957309234086,False,2,batch_gate,0,current_batch,91,1
+WNF-004,,Order,production_release,109.14622085486647,28.69957309234086,False,2,control,0,current_batch,91,1
+WNF-005,,Wash release control,release,109.14622085486647,23.29462364550411,True,2,batch_gate,0,current_batch,91,1
+WNF-005,,Order,production_release,109.14622085486647,23.29462364550411,True,2,control,0,current_batch,91,1
+WNF-006,,Wash release control,release,109.14622085486647,14.452041779345272,False,1,batch_gate,0,current_batch,91,1
+WNF-006,,Order,production_release,109.14622085486647,14.452041779345272,False,1,control,0,current_batch,91,1
+WNF-021,,Order,arrival,110.47121951183775,34.94602053916243,True,2,customer,0,current_batch,91,1
+WNF-021,,Drop-off and ticket,queue_enter,110.47121951183775,34.94602053916243,True,2,employee,6,current_batch,91,1
+WNF-019,,Sort and tag,work_end,110.81612839532376,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,L1,Wash,queue_enter,110.81612839532376,16.58513589023551,True,2,washer,0,current_batch,91,1
+WNF-019,L2,Wash,queue_enter,110.81612839532376,16.58513589023551,True,2,washer,0,current_batch,91,1
+WNF-019,,Wash release control,queue_enter,110.81612839532376,16.58513589023551,True,2,batch_gate,0,current_batch,91,1
+WNF-001,,Fold and package,setup_start,110.81612839532376,20.29334367536841,True,2,employee,6,current_batch,91,1
+WNF-001,,Fold and package,work_start,111.31612839532376,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-002,,Fold and package,work_end,124.49860940060265,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,,Order,production_complete,124.49860940060265,19.352212964394838,True,2,control,0,current_batch,91,1
+WNF-002,,Stage for collection,queue_enter,124.49860940060265,19.352212964394838,True,2,employee,5,current_batch,91,1
+WNF-002,,Notification release control,queue_enter,124.49860940060265,19.352212964394838,True,2,batch_gate,0,current_batch,91,1
+WNF-020,,Sort and tag,setup_start,124.49860940060265,23.853403877711127,False,1,employee,5,current_batch,91,1
+WNF-020,,Sort and tag,work_start,124.49860940060265,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-022,,Order,arrival,127.32446871627906,24.850141891548432,True,2,customer,0,current_batch,91,1
+WNF-022,,Drop-off and ticket,queue_enter,127.32446871627906,24.850141891548432,True,2,employee,5,current_batch,91,1
+WNF-020,,Sort and tag,work_end,129.13147208627478,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,L1,Wash,queue_enter,129.13147208627478,23.853403877711127,False,1,washer,0,current_batch,91,1
+WNF-020,,Wash release control,queue_enter,129.13147208627478,23.853403877711127,False,1,batch_gate,0,current_batch,91,1
+WNF-003,,Fold and package,setup_start,129.13147208627478,12.816591044213299,True,2,employee,5,current_batch,91,1
+WNF-003,,Fold and package,work_start,129.63147208627478,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-023,,Order,arrival,130.2021768601565,20.167544649078135,False,1,customer,0,current_batch,91,1
+WNF-023,,Drop-off and ticket,queue_enter,130.2021768601565,20.167544649078135,False,1,employee,5,current_batch,91,1
+WNF-001,,Fold and package,work_end,131.41794233237636,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Order,production_complete,131.41794233237636,20.29334367536841,True,2,control,0,current_batch,91,1
+WNF-001,,Stage for collection,queue_enter,131.41794233237636,20.29334367536841,True,2,employee,5,current_batch,91,1
+WNF-001,,Notification release control,queue_enter,131.41794233237636,20.29334367536841,True,2,batch_gate,0,current_batch,91,1
+WNF-004,L1,Wash,setup_start,131.41794233237636,28.69957309234086,False,2,washer,0,current_batch,91,1
+WNF-004,L1,Wash,work_start,133.04960626776796,28.69957309234086,False,2,washer,0,current_batch,91,1
+WNF-004,L2,Wash,setup_start,133.04960626776796,28.69957309234086,False,2,washer,0,current_batch,91,1
+WNF-024,,Order,arrival,133.95419987268212,20.99444659133553,True,2,customer,0,current_batch,91,1
+WNF-024,,Drop-off and ticket,queue_enter,133.95419987268212,20.99444659133553,True,2,employee,5,current_batch,91,1
+WNF-025,,Order,arrival,134.4996250153478,23.4442542465423,True,2,customer,0,current_batch,91,1
+WNF-025,,Drop-off and ticket,queue_enter,134.4996250153478,23.4442542465423,True,2,employee,6,current_batch,91,1
+WNF-004,L2,Wash,work_start,134.68127020315956,28.69957309234086,False,2,washer,0,current_batch,91,1
+WNF-005,L1,Wash,setup_start,134.68127020315956,23.29462364550411,True,2,washer,0,current_batch,91,1
+WNF-005,L1,Wash,work_start,136.5355882088113,23.29462364550411,True,2,washer,0,current_batch,91,1
+WNF-005,L2,Wash,setup_start,136.5355882088113,23.29462364550411,True,2,washer,0,current_batch,91,1
+WNF-005,L2,Wash,work_start,138.38990621446305,23.29462364550411,True,2,washer,0,current_batch,91,1
+WNF-006,L1,Wash,setup_start,138.38990621446305,14.452041779345272,False,1,washer,0,current_batch,91,1
+WNF-006,L1,Wash,work_start,139.6101242861949,14.452041779345272,False,1,washer,0,current_batch,91,1
+WNF-021,,Drop-off and ticket,setup_start,139.6101242861949,34.94602053916243,True,2,employee,4,current_batch,91,1
+WNF-021,,Drop-off and ticket,work_start,139.6101242861949,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-026,,Order,arrival,142.39985711186017,20.69411494026947,False,1,customer,0,current_batch,91,1
+WNF-026,,Drop-off and ticket,queue_enter,142.39985711186017,20.69411494026947,False,1,employee,4,current_batch,91,1
+WNF-003,,Fold and package,work_end,142.54004909732168,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,,Fold correction,queue_enter,142.54004909732168,12.816591044213299,True,2,employee,4,current_batch,91,1
+WNF-022,,Drop-off and ticket,setup_start,142.54004909732168,24.850141891548432,True,2,employee,5,current_batch,91,1
+WNF-022,,Drop-off and ticket,work_start,142.54004909732168,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-021,,Drop-off and ticket,work_end,143.04679166722835,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-021,,Sort and tag,queue_enter,143.04679166722835,34.94602053916243,True,2,employee,4,current_batch,91,1
+WNF-023,,Drop-off and ticket,setup_start,143.04679166722835,20.167544649078135,False,1,employee,5,current_batch,91,1
+WNF-023,,Drop-off and ticket,work_start,143.04679166722835,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Drop-off and ticket,work_end,145.64649360561643,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Sort and tag,queue_enter,145.64649360561643,20.167544649078135,False,1,employee,4,current_batch,91,1
+WNF-024,,Drop-off and ticket,setup_start,145.64649360561643,20.99444659133553,True,2,employee,5,current_batch,91,1
+WNF-024,,Drop-off and ticket,work_start,145.64649360561643,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-022,,Drop-off and ticket,work_end,145.76931215925563,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-022,,Sort and tag,queue_enter,145.76931215925563,24.850141891548432,True,2,employee,4,current_batch,91,1
+WNF-025,,Drop-off and ticket,setup_start,145.76931215925563,23.4442542465423,True,2,employee,5,current_batch,91,1
+WNF-025,,Drop-off and ticket,work_start,145.76931215925563,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Drop-off and ticket,work_end,148.13646945669683,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Sort and tag,queue_enter,148.13646945669683,23.4442542465423,True,2,employee,4,current_batch,91,1
+WNF-026,,Drop-off and ticket,setup_start,148.13646945669683,20.69411494026947,False,1,employee,5,current_batch,91,1
+WNF-026,,Drop-off and ticket,work_start,148.13646945669683,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-024,,Drop-off and ticket,work_end,148.85171309043622,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Sort and tag,queue_enter,148.85171309043622,20.99444659133553,True,2,employee,4,current_batch,91,1
+WNF-003,,Fold correction,setup_start,148.85171309043622,12.816591044213299,True,2,employee,5,current_batch,91,1
+WNF-003,,Fold correction,work_start,148.85171309043622,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-026,,Drop-off and ticket,work_end,151.186194428917,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,,Sort and tag,queue_enter,151.186194428917,20.69411494026947,False,1,employee,4,current_batch,91,1
+WNF-021,,Sort and tag,setup_start,151.186194428917,34.94602053916243,True,2,employee,5,current_batch,91,1
+WNF-021,,Sort and tag,work_start,151.186194428917,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-003,,Fold correction,work_end,152.97772068938085,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,,Order,production_complete,152.97772068938085,12.816591044213299,True,2,control,0,current_batch,91,1
+WNF-003,,Stage for collection,queue_enter,152.97772068938085,12.816591044213299,True,2,employee,4,current_batch,91,1
+WNF-003,,Notification release control,queue_enter,152.97772068938085,12.816591044213299,True,2,batch_gate,0,current_batch,91,1
+WNF-023,,Sort and tag,setup_start,152.97772068938085,20.167544649078135,False,1,employee,4,current_batch,91,1
+WNF-023,,Sort and tag,work_start,152.97772068938085,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-021,,Sort and tag,work_end,155.6274651952079,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-021,L1,Wash,queue_enter,155.6274651952079,34.94602053916243,True,2,washer,0,current_batch,91,1
+WNF-021,L2,Wash,queue_enter,155.6274651952079,34.94602053916243,True,2,washer,0,current_batch,91,1
+WNF-021,,Wash release control,queue_enter,155.6274651952079,34.94602053916243,True,2,batch_gate,0,current_batch,91,1
+WNF-022,,Sort and tag,setup_start,155.6274651952079,24.850141891548432,True,2,employee,3,current_batch,91,1
+WNF-022,,Sort and tag,work_start,155.6274651952079,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-023,,Sort and tag,work_end,157.39810692052322,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,L1,Wash,queue_enter,157.39810692052322,20.167544649078135,False,1,washer,0,current_batch,91,1
+WNF-023,,Wash release control,queue_enter,157.39810692052322,20.167544649078135,False,1,batch_gate,0,current_batch,91,1
+WNF-025,,Sort and tag,setup_start,157.39810692052322,23.4442542465423,True,2,employee,2,current_batch,91,1
+WNF-025,,Sort and tag,work_start,157.39810692052322,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-022,,Sort and tag,work_end,161.54080970369606,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-022,L1,Wash,queue_enter,161.54080970369606,24.850141891548432,True,2,washer,0,current_batch,91,1
+WNF-022,L2,Wash,queue_enter,161.54080970369606,24.850141891548432,True,2,washer,0,current_batch,91,1
+WNF-022,,Wash release control,queue_enter,161.54080970369606,24.850141891548432,True,2,batch_gate,0,current_batch,91,1
+WNF-024,,Sort and tag,setup_start,161.54080970369606,20.99444659133553,True,2,employee,1,current_batch,91,1
+WNF-024,,Sort and tag,work_start,161.54080970369606,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-004,L1,Wash,work_end,162.41972580800103,28.69957309234086,False,2,washer,0,current_batch,91,1
+WNF-025,,Sort and tag,work_end,162.63628049688683,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,L1,Wash,queue_enter,162.63628049688683,23.4442542465423,True,2,washer,0,current_batch,91,1
+WNF-025,L2,Wash,queue_enter,162.63628049688683,23.4442542465423,True,2,washer,0,current_batch,91,1
+WNF-025,,Wash release control,queue_enter,162.63628049688683,23.4442542465423,True,2,batch_gate,0,current_batch,91,1
+WNF-026,,Sort and tag,setup_start,162.63628049688683,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,,Sort and tag,work_start,162.63628049688683,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-005,L1,Wash,work_end,162.76547558208117,23.29462364550411,True,2,washer,0,current_batch,91,1
+WNF-004,L2,Wash,work_end,164.05138974339263,28.69957309234086,False,2,washer,0,current_batch,91,1
+WNF-004,L1,Dry,queue_enter,164.05138974339263,28.69957309234086,False,2,dryer,0,current_batch,91,1
+WNF-004,L2,Dry,queue_enter,164.05138974339263,28.69957309234086,False,2,dryer,0,current_batch,91,1
+WNF-005,L2,Wash,work_end,164.61979358773291,23.29462364550411,True,2,washer,0,current_batch,91,1
+WNF-005,L1,Dry,queue_enter,164.61979358773291,23.29462364550411,True,2,dryer,0,current_batch,91,1
+WNF-005,L2,Dry,queue_enter,164.61979358773291,23.29462364550411,True,2,dryer,0,current_batch,91,1
+WNF-027,,Order,arrival,165.01646904496576,14.691219430218238,True,2,customer,0,current_batch,91,1
+WNF-027,,Drop-off and ticket,queue_enter,165.01646904496576,14.691219430218238,True,2,employee,2,current_batch,91,1
+WNF-024,,Sort and tag,work_end,166.06385693931344,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,L1,Wash,queue_enter,166.06385693931344,20.99444659133553,True,2,washer,0,current_batch,91,1
+WNF-024,L2,Wash,queue_enter,166.06385693931344,20.99444659133553,True,2,washer,0,current_batch,91,1
+WNF-024,,Wash release control,queue_enter,166.06385693931344,20.99444659133553,True,2,batch_gate,0,current_batch,91,1
+WNF-004,L1,Dry,setup_start,166.06385693931344,28.69957309234086,False,2,dryer,0,current_batch,91,1
+WNF-004,L1,Dry,work_start,166.71385693931344,28.69957309234086,False,2,dryer,0,current_batch,91,1
+WNF-004,L2,Dry,setup_start,166.71385693931344,28.69957309234086,False,2,dryer,0,current_batch,91,1
+WNF-004,L2,Dry,work_start,167.36385693931345,28.69957309234086,False,2,dryer,0,current_batch,91,1
+WNF-005,L1,Dry,setup_start,167.36385693931345,23.29462364550411,True,2,dryer,0,current_batch,91,1
+WNF-026,,Sort and tag,work_end,167.41136012269524,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,L1,Wash,queue_enter,167.41136012269524,20.69411494026947,False,1,washer,0,current_batch,91,1
+WNF-026,,Wash release control,queue_enter,167.41136012269524,20.69411494026947,False,1,batch_gate,0,current_batch,91,1
+WNF-027,,Drop-off and ticket,setup_start,167.41136012269524,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,,Drop-off and ticket,work_start,167.41136012269524,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-005,L1,Dry,work_start,168.01385693931346,23.29462364550411,True,2,dryer,0,current_batch,91,1
+WNF-005,L2,Dry,setup_start,168.01385693931346,23.29462364550411,True,2,dryer,0,current_batch,91,1
+WNF-005,L2,Dry,work_start,168.66385693931346,23.29462364550411,True,2,dryer,0,current_batch,91,1
+WNF-002,,Notification release control,release,169.49860940060265,19.352212964394838,True,2,batch_gate,0,current_batch,91,1
+WNF-001,,Notification release control,release,169.49860940060265,20.29334367536841,True,2,batch_gate,0,current_batch,91,1
+WNF-003,,Notification release control,release,169.49860940060265,12.816591044213299,True,2,batch_gate,0,current_batch,91,1
+WNF-002,,Stage for collection,setup_start,169.49860940060265,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,,Stage for collection,work_start,169.49860940060265,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-027,,Drop-off and ticket,work_end,170.51464868014926,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,,Sort and tag,queue_enter,170.51464868014926,14.691219430218238,True,2,employee,1,current_batch,91,1
+WNF-001,,Stage for collection,setup_start,170.51464868014926,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Stage for collection,work_start,170.51464868014926,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-006,L1,Wash,work_end,171.15894271362816,14.452041779345272,False,1,washer,0,current_batch,91,1
+WNF-006,L1,Dry,queue_enter,171.15894271362816,14.452041779345272,False,1,dryer,0,current_batch,91,1
+WNF-002,,Stage for collection,work_end,172.62744865884898,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,,Send readiness notification,queue_enter,172.62744865884898,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,,Send readiness notification,setup_start,172.62744865884898,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,,Send readiness notification,work_start,172.62744865884898,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-001,,Stage for collection,work_end,173.35677050747105,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Send readiness notification,queue_enter,173.35677050747105,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Send readiness notification,setup_start,173.35677050747105,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Send readiness notification,work_start,173.35677050747105,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-002,,Send readiness notification,work_end,173.67039507826442,19.352212964394838,True,2,employee,0,current_batch,91,1
+WNF-002,,Order,ready_and_notified,173.67039507826442,19.352212964394838,True,2,customer,0,current_batch,91,1
+WNF-003,,Stage for collection,setup_start,173.67039507826442,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,,Stage for collection,work_start,173.67039507826442,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-001,,Send readiness notification,work_end,174.30414444991163,20.29334367536841,True,2,employee,0,current_batch,91,1
+WNF-001,,Order,ready_and_notified,174.30414444991163,20.29334367536841,True,2,customer,0,current_batch,91,1
+WNF-027,,Sort and tag,setup_start,174.30414444991163,14.691219430218238,True,2,employee,1,current_batch,91,1
+WNF-027,,Sort and tag,work_start,174.30414444991163,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-003,,Stage for collection,work_end,177.24526390593547,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,,Send readiness notification,queue_enter,177.24526390593547,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,,Send readiness notification,setup_start,177.24526390593547,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,,Send readiness notification,work_start,177.24526390593547,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-027,,Sort and tag,work_end,177.98518016629168,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,L1,Wash,queue_enter,177.98518016629168,14.691219430218238,True,2,washer,0,current_batch,91,1
+WNF-027,L2,Wash,queue_enter,177.98518016629168,14.691219430218238,True,2,washer,0,current_batch,91,1
+WNF-027,,Wash release control,queue_enter,177.98518016629168,14.691219430218238,True,2,batch_gate,0,current_batch,91,1
+WNF-006,L1,Dry,setup_start,177.98518016629168,14.452041779345272,False,1,dryer,0,current_batch,91,1
+WNF-003,,Send readiness notification,work_end,178.43688684849246,12.816591044213299,True,2,employee,0,current_batch,91,1
+WNF-003,,Order,ready_and_notified,178.43688684849246,12.816591044213299,True,2,customer,0,current_batch,91,1
+WNF-006,L1,Dry,work_start,178.6351801662917,14.452041779345272,False,1,dryer,0,current_batch,91,1
+WNF-028,,Order,arrival,183.90193486831797,15.77547445527074,True,2,customer,0,current_batch,91,1
+WNF-028,,Drop-off and ticket,queue_enter,183.90193486831797,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Drop-off and ticket,setup_start,183.90193486831797,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Drop-off and ticket,work_start,183.90193486831797,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Drop-off and ticket,work_end,186.72712342884137,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Sort and tag,queue_enter,186.72712342884137,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Sort and tag,setup_start,186.72712342884137,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Sort and tag,work_start,186.72712342884137,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-029,,Order,arrival,190.30931663113066,17.017527416761233,True,2,customer,0,current_batch,91,1
+WNF-029,,Drop-off and ticket,queue_enter,190.30931663113066,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Drop-off and ticket,setup_start,190.30931663113066,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Drop-off and ticket,work_start,190.30931663113066,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-028,,Sort and tag,work_end,191.12415812197108,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,L1,Wash,queue_enter,191.12415812197108,15.77547445527074,True,2,washer,0,current_batch,91,1
+WNF-028,L2,Wash,queue_enter,191.12415812197108,15.77547445527074,True,2,washer,0,current_batch,91,1
+WNF-028,,Wash release control,queue_enter,191.12415812197108,15.77547445527074,True,2,batch_gate,0,current_batch,91,1
+WNF-030,,Order,arrival,191.28530481946504,30.97378596609727,False,2,customer,0,current_batch,91,1
+WNF-030,,Drop-off and ticket,queue_enter,191.28530481946504,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Drop-off and ticket,setup_start,191.28530481946504,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Drop-off and ticket,work_start,191.28530481946504,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-031,,Order,arrival,191.55228413226232,14.007721955813448,False,1,customer,0,current_batch,91,1
+WNF-031,,Drop-off and ticket,queue_enter,191.55228413226232,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-029,,Drop-off and ticket,work_end,192.95969164717815,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Sort and tag,queue_enter,192.95969164717815,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-031,,Drop-off and ticket,setup_start,192.95969164717815,14.007721955813448,False,1,employee,1,current_batch,91,1
+WNF-031,,Drop-off and ticket,work_start,192.95969164717815,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-030,,Drop-off and ticket,work_end,194.12014125580882,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Sort and tag,queue_enter,194.12014125580882,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-029,,Sort and tag,setup_start,194.12014125580882,17.017527416761233,True,2,employee,1,current_batch,91,1
+WNF-029,,Sort and tag,work_start,194.12014125580882,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-032,,Order,arrival,195.10100050995516,13.453461101918526,True,2,customer,0,current_batch,91,1
+WNF-032,,Drop-off and ticket,queue_enter,195.10100050995516,13.453461101918526,True,2,employee,1,current_batch,91,1
+WNF-031,,Drop-off and ticket,work_end,195.72934823435293,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,,Sort and tag,queue_enter,195.72934823435293,14.007721955813448,False,1,employee,1,current_batch,91,1
+WNF-030,,Sort and tag,setup_start,195.72934823435293,30.97378596609727,False,2,employee,2,current_batch,91,1
+WNF-030,,Sort and tag,work_start,195.72934823435293,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-029,,Sort and tag,work_end,199.44695518634762,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,L1,Wash,queue_enter,199.44695518634762,17.017527416761233,True,2,washer,0,current_batch,91,1
+WNF-029,L2,Wash,queue_enter,199.44695518634762,17.017527416761233,True,2,washer,0,current_batch,91,1
+WNF-029,,Wash release control,queue_enter,199.44695518634762,17.017527416761233,True,2,batch_gate,0,current_batch,91,1
+WNF-032,,Drop-off and ticket,setup_start,199.44695518634762,13.453461101918526,True,2,employee,1,current_batch,91,1
+WNF-032,,Drop-off and ticket,work_start,199.44695518634762,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-030,,Sort and tag,work_end,201.99419677409514,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,L1,Wash,queue_enter,201.99419677409514,30.97378596609727,False,2,washer,0,current_batch,91,1
+WNF-030,L2,Wash,queue_enter,201.99419677409514,30.97378596609727,False,2,washer,0,current_batch,91,1
+WNF-030,,Wash release control,queue_enter,201.99419677409514,30.97378596609727,False,2,batch_gate,0,current_batch,91,1
+WNF-031,,Sort and tag,setup_start,201.99419677409514,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,,Sort and tag,work_start,201.99419677409514,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-032,,Drop-off and ticket,work_end,202.17249465521294,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Sort and tag,queue_enter,202.17249465521294,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Sort and tag,setup_start,202.17249465521294,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Sort and tag,work_start,202.17249465521294,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-033,,Order,arrival,204.5993457430895,25.4700438775615,False,2,customer,0,current_batch,91,1
+WNF-033,,Drop-off and ticket,queue_enter,204.5993457430895,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-032,,Sort and tag,work_end,207.67027371951283,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,L1,Wash,queue_enter,207.67027371951283,13.453461101918526,True,2,washer,0,current_batch,91,1
+WNF-032,L2,Wash,queue_enter,207.67027371951283,13.453461101918526,True,2,washer,0,current_batch,91,1
+WNF-032,,Wash release control,queue_enter,207.67027371951283,13.453461101918526,True,2,batch_gate,0,current_batch,91,1
+WNF-033,,Drop-off and ticket,setup_start,207.67027371951283,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Drop-off and ticket,work_start,207.67027371951283,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-031,,Sort and tag,work_end,208.18741722683097,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,L1,Wash,queue_enter,208.18741722683097,14.007721955813448,False,1,washer,0,current_batch,91,1
+WNF-031,,Wash release control,queue_enter,208.18741722683097,14.007721955813448,False,1,batch_gate,0,current_batch,91,1
+WNF-033,,Drop-off and ticket,work_end,210.87098561955298,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Sort and tag,queue_enter,210.87098561955298,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Sort and tag,setup_start,210.87098561955298,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Sort and tag,work_start,210.87098561955298,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-004,L1,Dry,work_end,211.67148743919762,28.69957309234086,False,2,dryer,0,current_batch,91,1
+WNF-004,L2,Dry,work_end,212.32148743919763,28.69957309234086,False,2,dryer,0,current_batch,91,1
+WNF-004,,Fold and package,queue_enter,212.32148743919763,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Fold and package,setup_start,212.32148743919763,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Fold and package,work_start,212.82148743919763,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-034,,Order,arrival,213.84739629484483,36.69192079232264,True,2,customer,0,current_batch,91,1
+WNF-034,,Drop-off and ticket,queue_enter,213.84739629484483,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-033,,Sort and tag,work_end,214.47664436648074,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,L1,Wash,queue_enter,214.47664436648074,25.4700438775615,False,2,washer,0,current_batch,91,1
+WNF-033,L2,Wash,queue_enter,214.47664436648074,25.4700438775615,False,2,washer,0,current_batch,91,1
+WNF-033,,Wash release control,queue_enter,214.47664436648074,25.4700438775615,False,2,batch_gate,0,current_batch,91,1
+WNF-034,,Drop-off and ticket,setup_start,214.47664436648074,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-034,,Drop-off and ticket,work_start,214.47664436648074,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-035,,Order,arrival,215.63123885464069,19.04947828134087,True,2,customer,0,current_batch,91,1
+WNF-035,,Drop-off and ticket,queue_enter,215.63123885464069,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-005,L1,Dry,work_end,216.5677538103841,23.29462364550411,True,2,dryer,0,current_batch,91,1
+WNF-005,L2,Dry,work_end,217.21775381038407,23.29462364550411,True,2,dryer,0,current_batch,91,1
+WNF-005,,Fold and package,queue_enter,217.21775381038407,23.29462364550411,True,2,employee,1,current_batch,91,1
+WNF-034,,Drop-off and ticket,work_end,217.46560199046934,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-034,,Sort and tag,queue_enter,217.46560199046934,36.69192079232264,True,2,employee,1,current_batch,91,1
+WNF-035,,Drop-off and ticket,setup_start,217.46560199046934,19.04947828134087,True,2,employee,2,current_batch,91,1
+WNF-035,,Drop-off and ticket,work_start,217.46560199046934,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-036,,Order,arrival,219.6091799866682,18.560521431419538,True,2,customer,0,current_batch,91,1
+WNF-036,,Drop-off and ticket,queue_enter,219.6091799866682,18.560521431419538,True,2,employee,2,current_batch,91,1
+WNF-035,,Drop-off and ticket,work_end,220.328432430226,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-035,,Sort and tag,queue_enter,220.328432430226,19.04947828134087,True,2,employee,2,current_batch,91,1
+WNF-005,,Fold and package,setup_start,220.328432430226,23.29462364550411,True,2,employee,3,current_batch,91,1
+WNF-005,,Fold and package,work_start,220.828432430226,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-006,L1,Dry,work_end,221.40043126430706,14.452041779345272,False,1,dryer,0,current_batch,91,1
+WNF-006,,Fold and package,queue_enter,221.40043126430706,14.452041779345272,False,1,employee,3,current_batch,91,1
+WNF-007,,Wash release control,release,221.40043126430706,17.602293802530834,False,1,batch_gate,0,current_batch,91,1
+WNF-007,,Order,production_release,221.40043126430706,17.602293802530834,False,1,control,0,current_batch,91,1
+WNF-008,,Wash release control,release,221.40043126430706,16.19887820930965,True,2,batch_gate,0,current_batch,91,1
+WNF-008,,Order,production_release,221.40043126430706,16.19887820930965,True,2,control,0,current_batch,91,1
+WNF-009,,Wash release control,release,221.40043126430706,18.052507658827015,True,2,batch_gate,0,current_batch,91,1
+WNF-009,,Order,production_release,221.40043126430706,18.052507658827015,True,2,control,0,current_batch,91,1
+WNF-037,,Order,arrival,221.535561866629,13.057941978041093,False,1,customer,0,current_batch,91,1
+WNF-037,,Drop-off and ticket,queue_enter,221.535561866629,13.057941978041093,False,1,employee,7,current_batch,91,1
+WNF-038,,Order,arrival,233.0224531157416,10.334709537910664,False,1,customer,0,current_batch,91,1
+WNF-038,,Drop-off and ticket,queue_enter,233.0224531157416,10.334709537910664,False,1,employee,8,current_batch,91,1
+WNF-005,,Fold and package,work_end,237.50074553023745,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Order,production_complete,237.50074553023745,23.29462364550411,True,2,control,0,current_batch,91,1
+WNF-005,,Stage for collection,queue_enter,237.50074553023745,23.29462364550411,True,2,employee,8,current_batch,91,1
+WNF-005,,Notification release control,queue_enter,237.50074553023745,23.29462364550411,True,2,batch_gate,0,current_batch,91,1
+WNF-034,,Sort and tag,setup_start,237.50074553023745,36.69192079232264,True,2,employee,8,current_batch,91,1
+WNF-034,,Sort and tag,work_start,237.50074553023745,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-004,,Fold and package,work_end,238.75553428740758,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Order,production_complete,238.75553428740758,28.69957309234086,False,2,control,0,current_batch,91,1
+WNF-004,,Stage for collection,queue_enter,238.75553428740758,28.69957309234086,False,2,employee,7,current_batch,91,1
+WNF-004,,Notification release control,queue_enter,238.75553428740758,28.69957309234086,False,2,batch_gate,0,current_batch,91,1
+WNF-036,,Drop-off and ticket,setup_start,238.75553428740758,18.560521431419538,True,2,employee,7,current_batch,91,1
+WNF-036,,Drop-off and ticket,work_start,238.75553428740758,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-039,,Order,arrival,239.96630636289314,19.61126746687039,True,2,customer,0,current_batch,91,1
+WNF-039,,Drop-off and ticket,queue_enter,239.96630636289314,19.61126746687039,True,2,employee,7,current_batch,91,1
+WNF-034,,Sort and tag,work_end,241.71005105064523,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-034,L1,Wash,queue_enter,241.71005105064523,36.69192079232264,True,2,washer,0,current_batch,91,1
+WNF-034,L2,Wash,queue_enter,241.71005105064523,36.69192079232264,True,2,washer,0,current_batch,91,1
+WNF-034,,Wash release control,queue_enter,241.71005105064523,36.69192079232264,True,2,batch_gate,0,current_batch,91,1
+WNF-035,,Sort and tag,setup_start,241.71005105064523,19.04947828134087,True,2,employee,7,current_batch,91,1
+WNF-035,,Sort and tag,work_start,241.71005105064523,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-036,,Drop-off and ticket,work_end,241.90562616112476,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-036,,Sort and tag,queue_enter,241.90562616112476,18.560521431419538,True,2,employee,6,current_batch,91,1
+WNF-006,,Fold and package,setup_start,241.90562616112476,14.452041779345272,False,1,employee,7,current_batch,91,1
+WNF-006,,Fold and package,work_start,242.40562616112476,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-035,,Sort and tag,work_end,246.99825132645088,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-035,L1,Wash,queue_enter,246.99825132645088,19.04947828134087,True,2,washer,0,current_batch,91,1
+WNF-035,L2,Wash,queue_enter,246.99825132645088,19.04947828134087,True,2,washer,0,current_batch,91,1
+WNF-035,,Wash release control,queue_enter,246.99825132645088,19.04947828134087,True,2,batch_gate,0,current_batch,91,1
+WNF-007,L1,Wash,setup_start,246.99825132645088,17.602293802530834,False,1,washer,0,current_batch,91,1
+WNF-007,L1,Wash,work_start,248.01569858930412,17.602293802530834,False,1,washer,0,current_batch,91,1
+WNF-008,L1,Wash,setup_start,248.01569858930412,16.19887820930965,True,2,washer,0,current_batch,91,1
+WNF-008,L1,Wash,work_start,249.69924063020628,16.19887820930965,True,2,washer,0,current_batch,91,1
+WNF-008,L2,Wash,setup_start,249.69924063020628,16.19887820930965,True,2,washer,0,current_batch,91,1
+WNF-008,L2,Wash,work_start,251.38278267110843,16.19887820930965,True,2,washer,0,current_batch,91,1
+WNF-009,L1,Wash,setup_start,251.38278267110843,18.052507658827015,True,2,washer,0,current_batch,91,1
+WNF-009,L1,Wash,work_start,252.518601994633,18.052507658827015,True,2,washer,0,current_batch,91,1
+WNF-009,L2,Wash,setup_start,252.518601994633,18.052507658827015,True,2,washer,0,current_batch,91,1
+WNF-006,,Fold and package,work_end,253.55596595582142,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Order,production_complete,253.55596595582142,14.452041779345272,False,1,control,0,current_batch,91,1
+WNF-006,,Stage for collection,queue_enter,253.55596595582142,14.452041779345272,False,1,employee,3,current_batch,91,1
+WNF-006,,Notification release control,queue_enter,253.55596595582142,14.452041779345272,False,1,batch_gate,0,current_batch,91,1
+WNF-037,,Drop-off and ticket,setup_start,253.55596595582142,13.057941978041093,False,1,employee,3,current_batch,91,1
+WNF-037,,Drop-off and ticket,work_start,253.55596595582142,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-009,L2,Wash,work_start,253.65442131815757,18.052507658827015,True,2,washer,0,current_batch,91,1
+WNF-038,,Drop-off and ticket,setup_start,253.65442131815757,10.334709537910664,False,1,employee,2,current_batch,91,1
+WNF-038,,Drop-off and ticket,work_start,253.65442131815757,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-037,,Drop-off and ticket,work_end,255.94311521154546,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Sort and tag,queue_enter,255.94311521154546,13.057941978041093,False,1,employee,1,current_batch,91,1
+WNF-039,,Drop-off and ticket,setup_start,255.94311521154546,19.61126746687039,True,2,employee,2,current_batch,91,1
+WNF-039,,Drop-off and ticket,work_start,255.94311521154546,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-038,,Drop-off and ticket,work_end,256.84354756657734,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,,Sort and tag,queue_enter,256.84354756657734,10.334709537910664,False,1,employee,1,current_batch,91,1
+WNF-036,,Sort and tag,setup_start,256.84354756657734,18.560521431419538,True,2,employee,2,current_batch,91,1
+WNF-036,,Sort and tag,work_start,256.84354756657734,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-039,,Drop-off and ticket,work_end,258.923611841064,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Sort and tag,queue_enter,258.923611841064,19.61126746687039,True,2,employee,1,current_batch,91,1
+WNF-037,,Sort and tag,setup_start,258.923611841064,13.057941978041093,False,1,employee,2,current_batch,91,1
+WNF-037,,Sort and tag,work_start,258.923611841064,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-036,,Sort and tag,work_end,261.5624505005839,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-036,L1,Wash,queue_enter,261.5624505005839,18.560521431419538,True,2,washer,0,current_batch,91,1
+WNF-036,L2,Wash,queue_enter,261.5624505005839,18.560521431419538,True,2,washer,0,current_batch,91,1
+WNF-036,,Wash release control,queue_enter,261.5624505005839,18.560521431419538,True,2,batch_gate,0,current_batch,91,1
+WNF-038,,Sort and tag,setup_start,261.5624505005839,10.334709537910664,False,1,employee,1,current_batch,91,1
+WNF-038,,Sort and tag,work_start,261.5624505005839,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-037,,Sort and tag,work_end,263.75595171481757,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,L1,Wash,queue_enter,263.75595171481757,13.057941978041093,False,1,washer,0,current_batch,91,1
+WNF-037,,Wash release control,queue_enter,263.75595171481757,13.057941978041093,False,1,batch_gate,0,current_batch,91,1
+WNF-039,,Sort and tag,setup_start,263.75595171481757,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Sort and tag,work_start,263.75595171481757,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-038,,Sort and tag,work_end,265.9716207956298,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,L1,Wash,queue_enter,265.9716207956298,10.334709537910664,False,1,washer,0,current_batch,91,1
+WNF-038,,Wash release control,queue_enter,265.9716207956298,10.334709537910664,False,1,batch_gate,0,current_batch,91,1
+WNF-039,,Sort and tag,work_end,268.53594988939653,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,L1,Wash,queue_enter,268.53594988939653,19.61126746687039,True,2,washer,0,current_batch,91,1
+WNF-039,L2,Wash,queue_enter,268.53594988939653,19.61126746687039,True,2,washer,0,current_batch,91,1
+WNF-039,,Wash release control,queue_enter,268.53594988939653,19.61126746687039,True,2,batch_gate,0,current_batch,91,1
+WNF-008,L1,Wash,work_end,278.0755765095531,16.19887820930965,True,2,washer,0,current_batch,91,1
+WNF-008,L2,Wash,work_end,279.75911855045524,16.19887820930965,True,2,washer,0,current_batch,91,1
+WNF-008,L1,Dry,queue_enter,279.75911855045524,16.19887820930965,True,2,dryer,0,current_batch,91,1
+WNF-008,L2,Dry,queue_enter,279.75911855045524,16.19887820930965,True,2,dryer,0,current_batch,91,1
+WNF-008,L1,Dry,setup_start,279.75911855045524,16.19887820930965,True,2,dryer,0,current_batch,91,1
+WNF-008,L1,Dry,work_start,280.4091185504552,16.19887820930965,True,2,dryer,0,current_batch,91,1
+WNF-008,L2,Dry,setup_start,280.4091185504552,16.19887820930965,True,2,dryer,0,current_batch,91,1
+WNF-008,L2,Dry,work_start,281.0591185504552,16.19887820930965,True,2,dryer,0,current_batch,91,1
+WNF-007,L1,Wash,work_end,281.34666919011187,17.602293802530834,False,1,washer,0,current_batch,91,1
+WNF-007,L1,Dry,queue_enter,281.34666919011187,17.602293802530834,False,1,dryer,0,current_batch,91,1
+WNF-007,L1,Dry,setup_start,281.34666919011187,17.602293802530834,False,1,dryer,0,current_batch,91,1
+WNF-007,L1,Dry,work_start,281.99666919011185,17.602293802530834,False,1,dryer,0,current_batch,91,1
+WNF-005,,Notification release control,release,282.50074553023745,23.29462364550411,True,2,batch_gate,0,current_batch,91,1
+WNF-004,,Notification release control,release,282.50074553023745,28.69957309234086,False,2,batch_gate,0,current_batch,91,1
+WNF-006,,Notification release control,release,282.50074553023745,14.452041779345272,False,1,batch_gate,0,current_batch,91,1
+WNF-005,,Stage for collection,setup_start,282.50074553023745,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Stage for collection,work_start,282.50074553023745,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-004,,Stage for collection,setup_start,282.50074553023745,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Stage for collection,work_start,282.50074553023745,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Stage for collection,work_end,285.35357374741693,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Send readiness notification,queue_enter,285.35357374741693,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Send readiness notification,setup_start,285.35357374741693,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Send readiness notification,work_start,285.35357374741693,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-009,L1,Wash,work_end,285.4731409092996,18.052507658827015,True,2,washer,0,current_batch,91,1
+WNF-005,,Stage for collection,work_end,285.8048298515736,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Send readiness notification,queue_enter,285.8048298515736,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Send readiness notification,setup_start,285.8048298515736,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Send readiness notification,work_start,285.8048298515736,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-004,,Send readiness notification,work_end,286.3045164864768,28.69957309234086,False,2,employee,0,current_batch,91,1
+WNF-004,,Order,ready_and_notified,286.3045164864768,28.69957309234086,False,2,customer,0,current_batch,91,1
+WNF-006,,Stage for collection,setup_start,286.3045164864768,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Stage for collection,work_start,286.3045164864768,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-009,L2,Wash,work_end,286.6089602328242,18.052507658827015,True,2,washer,0,current_batch,91,1
+WNF-009,L1,Dry,queue_enter,286.6089602328242,18.052507658827015,True,2,dryer,0,current_batch,91,1
+WNF-009,L2,Dry,queue_enter,286.6089602328242,18.052507658827015,True,2,dryer,0,current_batch,91,1
+WNF-005,,Send readiness notification,work_end,286.90619129201895,23.29462364550411,True,2,employee,0,current_batch,91,1
+WNF-005,,Order,ready_and_notified,286.90619129201895,23.29462364550411,True,2,customer,0,current_batch,91,1
+WNF-009,L1,Dry,setup_start,286.90619129201895,18.052507658827015,True,2,dryer,0,current_batch,91,1
+WNF-009,L1,Dry,work_start,287.5561912920189,18.052507658827015,True,2,dryer,0,current_batch,91,1
+WNF-009,L2,Dry,setup_start,287.5561912920189,18.052507658827015,True,2,dryer,0,current_batch,91,1
+WNF-009,L2,Dry,work_start,288.2061912920189,18.052507658827015,True,2,dryer,0,current_batch,91,1
+WNF-006,,Stage for collection,work_end,289.4588887112981,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Send readiness notification,queue_enter,289.4588887112981,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Send readiness notification,setup_start,289.4588887112981,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Send readiness notification,work_start,289.4588887112981,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Send readiness notification,work_end,290.51034611957186,14.452041779345272,False,1,employee,0,current_batch,91,1
+WNF-006,,Order,ready_and_notified,290.51034611957186,14.452041779345272,False,1,customer,0,current_batch,91,1
+WNF-007,L1,Dry,work_end,330.21133117413956,17.602293802530834,False,1,dryer,0,current_batch,91,1
+WNF-007,,Fold and package,queue_enter,330.21133117413956,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Fold and package,setup_start,330.21133117413956,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Fold and package,work_start,330.71133117413956,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-008,L1,Dry,work_end,332.19205569505635,16.19887820930965,True,2,dryer,0,current_batch,91,1
+WNF-008,L2,Dry,work_end,332.84205569505633,16.19887820930965,True,2,dryer,0,current_batch,91,1
+WNF-008,,Fold and package,queue_enter,332.84205569505633,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Fold and package,setup_start,332.84205569505633,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Fold and package,work_start,333.34205569505633,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-009,L1,Dry,work_end,335.137170486083,18.052507658827015,True,2,dryer,0,current_batch,91,1
+WNF-009,L2,Dry,work_end,335.78717048608297,18.052507658827015,True,2,dryer,0,current_batch,91,1
+WNF-009,,Fold and package,queue_enter,335.78717048608297,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-010,,Wash release control,release,335.78717048608297,14.984894733250277,True,2,batch_gate,0,current_batch,91,1
+WNF-010,,Order,production_release,335.78717048608297,14.984894733250277,True,2,control,0,current_batch,91,1
+WNF-011,,Wash release control,release,335.78717048608297,21.003302051201818,False,1,batch_gate,0,current_batch,91,1
+WNF-011,,Order,production_release,335.78717048608297,21.003302051201818,False,1,control,0,current_batch,91,1
+WNF-012,,Wash release control,release,335.78717048608297,13.359522320595545,False,1,batch_gate,0,current_batch,91,1
+WNF-012,,Order,production_release,335.78717048608297,13.359522320595545,False,1,control,0,current_batch,91,1
+WNF-007,,Fold and package,work_end,342.4320511278952,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Order,production_complete,342.4320511278952,17.602293802530834,False,1,control,0,current_batch,91,1
+WNF-007,,Stage for collection,queue_enter,342.4320511278952,17.602293802530834,False,1,employee,3,current_batch,91,1
+WNF-007,,Notification release control,queue_enter,342.4320511278952,17.602293802530834,False,1,batch_gate,0,current_batch,91,1
+WNF-009,,Fold and package,setup_start,342.4320511278952,18.052507658827015,True,2,employee,3,current_batch,91,1
+WNF-009,,Fold and package,work_start,342.9320511278952,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-008,,Fold and package,work_end,347.4089548211113,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Order,production_complete,347.4089548211113,16.19887820930965,True,2,control,0,current_batch,91,1
+WNF-008,,Stage for collection,queue_enter,347.4089548211113,16.19887820930965,True,2,employee,2,current_batch,91,1
+WNF-008,,Notification release control,queue_enter,347.4089548211113,16.19887820930965,True,2,batch_gate,0,current_batch,91,1
+WNF-010,L1,Wash,setup_start,347.4089548211113,14.984894733250277,True,2,washer,0,current_batch,91,1
+WNF-010,L1,Wash,work_start,348.90486804810723,14.984894733250277,True,2,washer,0,current_batch,91,1
+WNF-010,L2,Wash,setup_start,348.90486804810723,14.984894733250277,True,2,washer,0,current_batch,91,1
+WNF-010,L2,Wash,work_start,350.40078127510316,14.984894733250277,True,2,washer,0,current_batch,91,1
+WNF-011,L1,Wash,setup_start,350.40078127510316,21.003302051201818,False,1,washer,0,current_batch,91,1
+WNF-011,L1,Wash,work_start,351.89117204540827,21.003302051201818,False,1,washer,0,current_batch,91,1
+WNF-012,L1,Wash,setup_start,351.89117204540827,13.359522320595545,False,1,washer,0,current_batch,91,1
+WNF-012,L1,Wash,work_start,353.7009344899809,13.359522320595545,False,1,washer,0,current_batch,91,1
+WNF-009,,Fold and package,work_end,358.1622120939233,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Order,production_complete,358.1622120939233,18.052507658827015,True,2,control,0,current_batch,91,1
+WNF-009,,Stage for collection,queue_enter,358.1622120939233,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Notification release control,queue_enter,358.1622120939233,18.052507658827015,True,2,batch_gate,0,current_batch,91,1
+WNF-010,L1,Wash,work_end,377.2101896278878,14.984894733250277,True,2,washer,0,current_batch,91,1
+WNF-010,L2,Wash,work_end,378.70610285488374,14.984894733250277,True,2,washer,0,current_batch,91,1
+WNF-010,L1,Dry,queue_enter,378.70610285488374,14.984894733250277,True,2,dryer,0,current_batch,91,1
+WNF-010,L2,Dry,queue_enter,378.70610285488374,14.984894733250277,True,2,dryer,0,current_batch,91,1
+WNF-010,L1,Dry,setup_start,378.70610285488374,14.984894733250277,True,2,dryer,0,current_batch,91,1
+WNF-010,L1,Dry,work_start,379.3561028548837,14.984894733250277,True,2,dryer,0,current_batch,91,1
+WNF-010,L2,Dry,setup_start,379.3561028548837,14.984894733250277,True,2,dryer,0,current_batch,91,1
+WNF-010,L2,Dry,work_start,380.0061028548837,14.984894733250277,True,2,dryer,0,current_batch,91,1
+WNF-011,L1,Wash,work_end,383.20935147941594,21.003302051201818,False,1,washer,0,current_batch,91,1
+WNF-011,L1,Dry,queue_enter,383.20935147941594,21.003302051201818,False,1,dryer,0,current_batch,91,1
+WNF-011,L1,Dry,setup_start,383.20935147941594,21.003302051201818,False,1,dryer,0,current_batch,91,1
+WNF-011,L1,Dry,work_start,383.8593514794159,21.003302051201818,False,1,dryer,0,current_batch,91,1
+WNF-012,L1,Wash,work_end,386.19062577512994,13.359522320595545,False,1,washer,0,current_batch,91,1
+WNF-012,L1,Dry,queue_enter,386.19062577512994,13.359522320595545,False,1,dryer,0,current_batch,91,1
+WNF-012,L1,Dry,setup_start,386.19062577512994,13.359522320595545,False,1,dryer,0,current_batch,91,1
+WNF-012,L1,Dry,work_start,386.8406257751299,13.359522320595545,False,1,dryer,0,current_batch,91,1
+WNF-007,,Notification release control,release,387.4320511278952,17.602293802530834,False,1,batch_gate,0,current_batch,91,1
+WNF-008,,Notification release control,release,387.4320511278952,16.19887820930965,True,2,batch_gate,0,current_batch,91,1
+WNF-009,,Notification release control,release,387.4320511278952,18.052507658827015,True,2,batch_gate,0,current_batch,91,1
+WNF-007,,Stage for collection,setup_start,387.4320511278952,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Stage for collection,work_start,387.4320511278952,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-008,,Stage for collection,setup_start,387.4320511278952,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Stage for collection,work_start,387.4320511278952,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-007,,Stage for collection,work_end,390.02116886118534,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Send readiness notification,queue_enter,390.02116886118534,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Send readiness notification,setup_start,390.02116886118534,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Send readiness notification,work_start,390.02116886118534,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-008,,Stage for collection,work_end,390.7511190306519,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Send readiness notification,queue_enter,390.7511190306519,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Send readiness notification,setup_start,390.7511190306519,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Send readiness notification,work_start,390.7511190306519,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-007,,Send readiness notification,work_end,390.8842081056154,17.602293802530834,False,1,employee,0,current_batch,91,1
+WNF-007,,Order,ready_and_notified,390.8842081056154,17.602293802530834,False,1,customer,0,current_batch,91,1
+WNF-009,,Stage for collection,setup_start,390.8842081056154,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Stage for collection,work_start,390.8842081056154,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-008,,Send readiness notification,work_end,391.85747499823754,16.19887820930965,True,2,employee,0,current_batch,91,1
+WNF-008,,Order,ready_and_notified,391.85747499823754,16.19887820930965,True,2,customer,0,current_batch,91,1
+WNF-009,,Stage for collection,work_end,393.7085255901394,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Send readiness notification,queue_enter,393.7085255901394,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Send readiness notification,setup_start,393.7085255901394,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Send readiness notification,work_start,393.7085255901394,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Send readiness notification,work_end,394.6499647516474,18.052507658827015,True,2,employee,0,current_batch,91,1
+WNF-009,,Order,ready_and_notified,394.6499647516474,18.052507658827015,True,2,customer,0,current_batch,91,1
+WNF-010,L1,Dry,work_end,421.17243327011994,14.984894733250277,True,2,dryer,0,current_batch,91,1
+WNF-010,L2,Dry,work_end,421.8224332701199,14.984894733250277,True,2,dryer,0,current_batch,91,1
+WNF-010,,Fold and package,queue_enter,421.8224332701199,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Fold and package,setup_start,421.8224332701199,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Fold and package,work_start,422.3224332701199,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-011,L1,Dry,work_end,430.6330436525127,21.003302051201818,False,1,dryer,0,current_batch,91,1
+WNF-011,,Fold and package,queue_enter,430.6330436525127,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-011,,Fold and package,setup_start,430.6330436525127,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-011,,Fold and package,work_start,431.1330436525127,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-012,L1,Dry,work_end,431.9581713815336,13.359522320595545,False,1,dryer,0,current_batch,91,1
+WNF-012,,Fold and package,queue_enter,431.9581713815336,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-013,,Wash release control,release,431.9581713815336,39.512242052779804,False,2,batch_gate,0,current_batch,91,1
+WNF-013,,Order,production_release,431.9581713815336,39.512242052779804,False,2,control,0,current_batch,91,1
+WNF-014,,Wash release control,release,431.9581713815336,29.824743956155157,True,2,batch_gate,0,current_batch,91,1
+WNF-014,,Order,production_release,431.9581713815336,29.824743956155157,True,2,control,0,current_batch,91,1
+WNF-015,,Wash release control,release,431.9581713815336,19.865064130961194,False,1,batch_gate,0,current_batch,91,1
+WNF-015,,Order,production_release,431.9581713815336,19.865064130961194,False,1,control,0,current_batch,91,1
+WNF-010,,Fold and package,work_end,437.2953950303408,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Order,production_complete,437.2953950303408,14.984894733250277,True,2,control,0,current_batch,91,1
+WNF-010,,Stage for collection,queue_enter,437.2953950303408,14.984894733250277,True,2,employee,3,current_batch,91,1
+WNF-010,,Notification release control,queue_enter,437.2953950303408,14.984894733250277,True,2,batch_gate,0,current_batch,91,1
+WNF-012,,Fold and package,setup_start,437.2953950303408,13.359522320595545,False,1,employee,3,current_batch,91,1
+WNF-012,,Fold and package,work_start,437.7953950303408,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-011,,Fold and package,work_end,447.26658201266355,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-011,,Order,production_complete,447.26658201266355,21.003302051201818,False,1,control,0,current_batch,91,1
+WNF-011,,Stage for collection,queue_enter,447.26658201266355,21.003302051201818,False,1,employee,2,current_batch,91,1
+WNF-011,,Notification release control,queue_enter,447.26658201266355,21.003302051201818,False,1,batch_gate,0,current_batch,91,1
+WNF-013,L1,Wash,setup_start,447.26658201266355,39.512242052779804,False,2,washer,0,current_batch,91,1
+WNF-013,L1,Wash,work_start,448.5842579274647,39.512242052779804,False,2,washer,0,current_batch,91,1
+WNF-013,L2,Wash,setup_start,448.5842579274647,39.512242052779804,False,2,washer,0,current_batch,91,1
+WNF-012,,Fold and package,work_end,449.2686921692995,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-012,,Order,production_complete,449.2686921692995,13.359522320595545,False,1,control,0,current_batch,91,1
+WNF-012,,Stage for collection,queue_enter,449.2686921692995,13.359522320595545,False,1,employee,1,current_batch,91,1
+WNF-012,,Notification release control,queue_enter,449.2686921692995,13.359522320595545,False,1,batch_gate,0,current_batch,91,1
+WNF-014,L1,Wash,setup_start,449.2686921692995,29.824743956155157,True,2,washer,0,current_batch,91,1
+WNF-013,L2,Wash,work_start,449.90193384226586,39.512242052779804,False,2,washer,0,current_batch,91,1
+WNF-015,L1,Wash,setup_start,449.90193384226586,19.865064130961194,False,1,washer,0,current_batch,91,1
+WNF-014,L1,Wash,work_start,450.7084455880614,29.824743956155157,True,2,washer,0,current_batch,91,1
+WNF-014,L2,Wash,setup_start,450.7084455880614,29.824743956155157,True,2,washer,0,current_batch,91,1
+WNF-015,L1,Wash,work_start,451.8495362816962,19.865064130961194,False,1,washer,0,current_batch,91,1
+WNF-014,L2,Wash,work_start,452.1481990068233,29.824743956155157,True,2,washer,0,current_batch,91,1
+WNF-015,L1,Wash,work_end,479.3382869680112,19.865064130961194,False,1,washer,0,current_batch,91,1
+WNF-015,L1,Dry,queue_enter,479.3382869680112,19.865064130961194,False,1,dryer,0,current_batch,91,1
+WNF-015,L1,Dry,setup_start,479.3382869680112,19.865064130961194,False,1,dryer,0,current_batch,91,1
+WNF-015,L1,Dry,work_start,479.98828696801115,19.865064130961194,False,1,dryer,0,current_batch,91,1
+WNF-014,L1,Wash,work_end,480.92497872853903,29.824743956155157,True,2,washer,0,current_batch,91,1
+WNF-010,,Notification release control,release,482.2953950303408,14.984894733250277,True,2,batch_gate,0,current_batch,91,1
+WNF-011,,Notification release control,release,482.2953950303408,21.003302051201818,False,1,batch_gate,0,current_batch,91,1
+WNF-012,,Notification release control,release,482.2953950303408,13.359522320595545,False,1,batch_gate,0,current_batch,91,1
+WNF-010,,Stage for collection,setup_start,482.2953950303408,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Stage for collection,work_start,482.2953950303408,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-011,,Stage for collection,setup_start,482.2953950303408,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-011,,Stage for collection,work_start,482.2953950303408,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-014,L2,Wash,work_end,482.3647321473009,29.824743956155157,True,2,washer,0,current_batch,91,1
+WNF-014,L1,Dry,queue_enter,482.3647321473009,29.824743956155157,True,2,dryer,0,current_batch,91,1
+WNF-014,L2,Dry,queue_enter,482.3647321473009,29.824743956155157,True,2,dryer,0,current_batch,91,1
+WNF-013,L1,Wash,work_end,482.5002923205742,39.512242052779804,False,2,washer,0,current_batch,91,1
+WNF-013,L2,Wash,work_end,483.81796823537536,39.512242052779804,False,2,washer,0,current_batch,91,1
+WNF-013,L1,Dry,queue_enter,483.81796823537536,39.512242052779804,False,2,dryer,0,current_batch,91,1
+WNF-013,L2,Dry,queue_enter,483.81796823537536,39.512242052779804,False,2,dryer,0,current_batch,91,1
+WNF-011,,Stage for collection,work_end,484.58102114002133,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-011,,Send readiness notification,queue_enter,484.58102114002133,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-011,,Send readiness notification,setup_start,484.58102114002133,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-011,,Send readiness notification,work_start,484.58102114002133,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-010,,Stage for collection,work_end,484.85566538096356,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Send readiness notification,queue_enter,484.85566538096356,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Send readiness notification,setup_start,484.85566538096356,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Send readiness notification,work_start,484.85566538096356,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-011,,Send readiness notification,work_end,485.34289650991485,21.003302051201818,False,1,employee,0,current_batch,91,1
+WNF-011,,Order,ready_and_notified,485.34289650991485,21.003302051201818,False,1,customer,0,current_batch,91,1
+WNF-012,,Stage for collection,setup_start,485.34289650991485,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-012,,Stage for collection,work_start,485.34289650991485,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-010,,Send readiness notification,work_end,485.7090888311712,14.984894733250277,True,2,employee,0,current_batch,91,1
+WNF-010,,Order,ready_and_notified,485.7090888311712,14.984894733250277,True,2,customer,0,current_batch,91,1
+WNF-014,L1,Dry,setup_start,485.7090888311712,29.824743956155157,True,2,dryer,0,current_batch,91,1
+WNF-014,L1,Dry,work_start,486.35908883117116,29.824743956155157,True,2,dryer,0,current_batch,91,1
+WNF-014,L2,Dry,setup_start,486.35908883117116,29.824743956155157,True,2,dryer,0,current_batch,91,1
+WNF-014,L2,Dry,work_start,487.00908883117114,29.824743956155157,True,2,dryer,0,current_batch,91,1
+WNF-013,L1,Dry,setup_start,487.00908883117114,39.512242052779804,False,2,dryer,0,current_batch,91,1
+WNF-013,L1,Dry,work_start,487.6590888311711,39.512242052779804,False,2,dryer,0,current_batch,91,1
+WNF-013,L2,Dry,setup_start,487.6590888311711,39.512242052779804,False,2,dryer,0,current_batch,91,1
+WNF-012,,Stage for collection,work_end,487.9139611241969,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-012,,Send readiness notification,queue_enter,487.9139611241969,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-012,,Send readiness notification,setup_start,487.9139611241969,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-012,,Send readiness notification,work_start,487.9139611241969,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-013,L2,Dry,work_start,488.3090888311711,39.512242052779804,False,2,dryer,0,current_batch,91,1
+WNF-012,,Send readiness notification,work_end,488.7709826622909,13.359522320595545,False,1,employee,0,current_batch,91,1
+WNF-012,,Order,ready_and_notified,488.7709826622909,13.359522320595545,False,1,customer,0,current_batch,91,1
+WNF-015,L1,Dry,work_end,528.0840721690143,19.865064130961194,False,1,dryer,0,current_batch,91,1
+WNF-015,,Fold and package,queue_enter,528.0840721690143,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Fold and package,setup_start,528.0840721690143,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Fold and package,work_start,528.5840721690143,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-014,L1,Dry,work_end,528.8495841000291,29.824743956155157,True,2,dryer,0,current_batch,91,1
+WNF-014,L2,Dry,work_end,529.4995841000291,29.824743956155157,True,2,dryer,0,current_batch,91,1
+WNF-014,,Fold and package,queue_enter,529.4995841000291,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Fold and package,setup_start,529.4995841000291,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Fold and package,work_start,529.9995841000291,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-013,L1,Dry,work_end,531.2359359919094,39.512242052779804,False,2,dryer,0,current_batch,91,1
+WNF-013,L2,Dry,work_end,531.8859359919094,39.512242052779804,False,2,dryer,0,current_batch,91,1
+WNF-013,,Fold and package,queue_enter,531.8859359919094,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-016,,Wash release control,release,531.8859359919094,14.38328894352393,False,1,batch_gate,0,current_batch,91,1
+WNF-016,,Order,production_release,531.8859359919094,14.38328894352393,False,1,control,0,current_batch,91,1
+WNF-017,,Wash release control,release,531.8859359919094,20.930879260961984,True,2,batch_gate,0,current_batch,91,1
+WNF-017,,Order,production_release,531.8859359919094,20.930879260961984,True,2,control,0,current_batch,91,1
+WNF-018,,Wash release control,release,531.8859359919094,14.511636207934467,False,1,batch_gate,0,current_batch,91,1
+WNF-018,,Order,production_release,531.8859359919094,14.511636207934467,False,1,control,0,current_batch,91,1
+WNF-015,,Fold and package,work_end,540.5153424210819,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Order,production_complete,540.5153424210819,19.865064130961194,False,1,control,0,current_batch,91,1
+WNF-015,,Stage for collection,queue_enter,540.5153424210819,19.865064130961194,False,1,employee,3,current_batch,91,1
+WNF-015,,Notification release control,queue_enter,540.5153424210819,19.865064130961194,False,1,batch_gate,0,current_batch,91,1
+WNF-013,,Fold and package,setup_start,540.5153424210819,39.512242052779804,False,2,employee,3,current_batch,91,1
+WNF-013,,Fold and package,work_start,541.0153424210819,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-014,,Fold and package,work_end,545.1117689135748,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Order,production_complete,545.1117689135748,29.824743956155157,True,2,control,0,current_batch,91,1
+WNF-014,,Stage for collection,queue_enter,545.1117689135748,29.824743956155157,True,2,employee,2,current_batch,91,1
+WNF-014,,Notification release control,queue_enter,545.1117689135748,29.824743956155157,True,2,batch_gate,0,current_batch,91,1
+WNF-016,L1,Wash,setup_start,545.1117689135748,14.38328894352393,False,1,washer,0,current_batch,91,1
+WNF-016,L1,Wash,work_start,546.9844271899577,14.38328894352393,False,1,washer,0,current_batch,91,1
+WNF-017,L1,Wash,setup_start,546.9844271899577,20.930879260961984,True,2,washer,0,current_batch,91,1
+WNF-017,L1,Wash,work_start,548.3319190304001,20.930879260961984,True,2,washer,0,current_batch,91,1
+WNF-017,L2,Wash,setup_start,548.3319190304001,20.930879260961984,True,2,washer,0,current_batch,91,1
+WNF-017,L2,Wash,work_start,549.6794108708424,20.930879260961984,True,2,washer,0,current_batch,91,1
+WNF-018,L1,Wash,setup_start,549.6794108708424,14.511636207934467,False,1,washer,0,current_batch,91,1
+WNF-018,L1,Wash,work_start,550.8696889216924,14.511636207934467,False,1,washer,0,current_batch,91,1
+WNF-013,,Fold and package,work_end,567.4406338074195,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Fold correction,queue_enter,567.4406338074195,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Fold correction,setup_start,567.4406338074195,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Fold correction,work_start,567.4406338074195,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-017,L1,Wash,work_end,577.0793392513516,20.930879260961984,True,2,washer,0,current_batch,91,1
+WNF-017,L2,Wash,work_end,578.4268310917939,20.930879260961984,True,2,washer,0,current_batch,91,1
+WNF-017,L1,Dry,queue_enter,578.4268310917939,20.930879260961984,True,2,dryer,0,current_batch,91,1
+WNF-017,L2,Dry,queue_enter,578.4268310917939,20.930879260961984,True,2,dryer,0,current_batch,91,1
+WNF-017,L1,Dry,setup_start,578.4268310917939,20.930879260961984,True,2,dryer,0,current_batch,91,1
+WNF-016,L1,Wash,work_end,578.5049611083696,14.38328894352393,False,1,washer,0,current_batch,91,1
+WNF-016,L1,Dry,queue_enter,578.5049611083696,14.38328894352393,False,1,dryer,0,current_batch,91,1
+WNF-017,L1,Dry,work_start,579.0768310917939,20.930879260961984,True,2,dryer,0,current_batch,91,1
+WNF-017,L2,Dry,setup_start,579.0768310917939,20.930879260961984,True,2,dryer,0,current_batch,91,1
+WNF-017,L2,Dry,work_start,579.7268310917939,20.930879260961984,True,2,dryer,0,current_batch,91,1
+WNF-016,L1,Dry,setup_start,579.7268310917939,14.38328894352393,False,1,dryer,0,current_batch,91,1
+WNF-016,L1,Dry,work_start,580.3768310917939,14.38328894352393,False,1,dryer,0,current_batch,91,1
+WNF-013,,Fold correction,work_end,581.1459134596973,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Order,production_complete,581.1459134596973,39.512242052779804,False,2,control,0,current_batch,91,1
+WNF-013,,Stage for collection,queue_enter,581.1459134596973,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Notification release control,queue_enter,581.1459134596973,39.512242052779804,False,2,batch_gate,0,current_batch,91,1
+WNF-018,L1,Wash,work_end,582.4483401279751,14.511636207934467,False,1,washer,0,current_batch,91,1
+WNF-018,L1,Dry,queue_enter,582.4483401279751,14.511636207934467,False,1,dryer,0,current_batch,91,1
+WNF-018,L1,Dry,setup_start,582.4483401279751,14.511636207934467,False,1,dryer,0,current_batch,91,1
+WNF-018,L1,Dry,work_start,583.0983401279751,14.511636207934467,False,1,dryer,0,current_batch,91,1
+WNF-015,,Notification release control,release,585.5153424210819,19.865064130961194,False,1,batch_gate,0,current_batch,91,1
+WNF-014,,Notification release control,release,585.5153424210819,29.824743956155157,True,2,batch_gate,0,current_batch,91,1
+WNF-013,,Notification release control,release,585.5153424210819,39.512242052779804,False,2,batch_gate,0,current_batch,91,1
+WNF-015,,Stage for collection,setup_start,585.5153424210819,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Stage for collection,work_start,585.5153424210819,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-014,,Stage for collection,setup_start,585.5153424210819,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Stage for collection,work_start,585.5153424210819,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Stage for collection,work_end,588.6284421618222,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Send readiness notification,queue_enter,588.6284421618222,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Send readiness notification,setup_start,588.6284421618222,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Send readiness notification,work_start,588.6284421618222,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-015,,Stage for collection,work_end,589.2580477645174,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Send readiness notification,queue_enter,589.2580477645174,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Send readiness notification,setup_start,589.2580477645174,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Send readiness notification,work_start,589.2580477645174,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-014,,Send readiness notification,work_end,589.6661420754024,29.824743956155157,True,2,employee,0,current_batch,91,1
+WNF-014,,Order,ready_and_notified,589.6661420754024,29.824743956155157,True,2,customer,0,current_batch,91,1
+WNF-013,,Stage for collection,setup_start,589.6661420754024,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Stage for collection,work_start,589.6661420754024,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-015,,Send readiness notification,work_end,590.5056162123293,19.865064130961194,False,1,employee,0,current_batch,91,1
+WNF-015,,Order,ready_and_notified,590.5056162123293,19.865064130961194,False,1,customer,0,current_batch,91,1
+WNF-013,,Stage for collection,work_end,592.4658812168545,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Send readiness notification,queue_enter,592.4658812168545,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Send readiness notification,setup_start,592.4658812168545,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Send readiness notification,work_start,592.4658812168545,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Send readiness notification,work_end,593.3991275973386,39.512242052779804,False,2,employee,0,current_batch,91,1
+WNF-013,,Order,ready_and_notified,593.3991275973386,39.512242052779804,False,2,customer,0,current_batch,91,1
+WNF-017,L1,Dry,work_end,624.3859914194185,20.930879260961984,True,2,dryer,0,current_batch,91,1
+WNF-017,L2,Dry,work_end,625.0359914194185,20.930879260961984,True,2,dryer,0,current_batch,91,1
+WNF-017,,Fold and package,queue_enter,625.0359914194185,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Fold and package,setup_start,625.0359914194185,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-016,L1,Dry,work_end,625.5089345286798,14.38328894352393,False,1,dryer,0,current_batch,91,1
+WNF-016,,Fold and package,queue_enter,625.5089345286798,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Fold and package,setup_start,625.5089345286798,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-017,,Fold and package,work_start,625.5359914194185,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-016,,Fold and package,work_start,626.0089345286798,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-018,L1,Dry,work_end,630.1240306169688,14.511636207934467,False,1,dryer,0,current_batch,91,1
+WNF-018,,Fold and package,queue_enter,630.1240306169688,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-019,,Wash release control,release,630.1240306169688,16.58513589023551,True,2,batch_gate,0,current_batch,91,1
+WNF-019,,Order,production_release,630.1240306169688,16.58513589023551,True,2,control,0,current_batch,91,1
+WNF-020,,Wash release control,release,630.1240306169688,23.853403877711127,False,1,batch_gate,0,current_batch,91,1
+WNF-020,,Order,production_release,630.1240306169688,23.853403877711127,False,1,control,0,current_batch,91,1
+WNF-021,,Wash release control,release,630.1240306169688,34.94602053916243,True,2,batch_gate,0,current_batch,91,1
+WNF-021,,Order,production_release,630.1240306169688,34.94602053916243,True,2,control,0,current_batch,91,1
+WNF-016,,Fold and package,work_end,637.5461060607007,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Order,production_complete,637.5461060607007,14.38328894352393,False,1,control,0,current_batch,91,1
+WNF-016,,Stage for collection,queue_enter,637.5461060607007,14.38328894352393,False,1,employee,3,current_batch,91,1
+WNF-016,,Notification release control,queue_enter,637.5461060607007,14.38328894352393,False,1,batch_gate,0,current_batch,91,1
+WNF-018,,Fold and package,setup_start,637.5461060607007,14.511636207934467,False,1,employee,3,current_batch,91,1
+WNF-018,,Fold and package,work_start,638.0461060607007,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-017,,Fold and package,work_end,640.760771816086,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Order,production_complete,640.760771816086,20.930879260961984,True,2,control,0,current_batch,91,1
+WNF-017,,Stage for collection,queue_enter,640.760771816086,20.930879260961984,True,2,employee,2,current_batch,91,1
+WNF-017,,Notification release control,queue_enter,640.760771816086,20.930879260961984,True,2,batch_gate,0,current_batch,91,1
+WNF-019,L1,Wash,setup_start,640.760771816086,16.58513589023551,True,2,washer,0,current_batch,91,1
+WNF-019,L1,Wash,work_start,642.2653402736731,16.58513589023551,True,2,washer,0,current_batch,91,1
+WNF-019,L2,Wash,setup_start,642.2653402736731,16.58513589023551,True,2,washer,0,current_batch,91,1
+WNF-019,L2,Wash,work_start,643.7699087312602,16.58513589023551,True,2,washer,0,current_batch,91,1
+WNF-020,L1,Wash,setup_start,643.7699087312602,23.853403877711127,False,1,washer,0,current_batch,91,1
+WNF-020,L1,Wash,work_start,645.1799757348886,23.853403877711127,False,1,washer,0,current_batch,91,1
+WNF-021,L1,Wash,setup_start,645.1799757348886,34.94602053916243,True,2,washer,0,current_batch,91,1
+WNF-021,L1,Wash,work_start,646.3767377287354,34.94602053916243,True,2,washer,0,current_batch,91,1
+WNF-021,L2,Wash,setup_start,646.3767377287354,34.94602053916243,True,2,washer,0,current_batch,91,1
+WNF-021,L2,Wash,work_start,647.5734997225823,34.94602053916243,True,2,washer,0,current_batch,91,1
+WNF-018,,Fold and package,work_end,650.0269317579069,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Order,production_complete,650.0269317579069,14.511636207934467,False,1,control,0,current_batch,91,1
+WNF-018,,Stage for collection,queue_enter,650.0269317579069,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Notification release control,queue_enter,650.0269317579069,14.511636207934467,False,1,batch_gate,0,current_batch,91,1
+WNF-019,L1,Wash,work_end,671.6783463605996,16.58513589023551,True,2,washer,0,current_batch,91,1
+WNF-019,L2,Wash,work_end,673.1829148181866,16.58513589023551,True,2,washer,0,current_batch,91,1
+WNF-019,L1,Dry,queue_enter,673.1829148181866,16.58513589023551,True,2,dryer,0,current_batch,91,1
+WNF-019,L2,Dry,queue_enter,673.1829148181866,16.58513589023551,True,2,dryer,0,current_batch,91,1
+WNF-019,L1,Dry,setup_start,673.1829148181866,16.58513589023551,True,2,dryer,0,current_batch,91,1
+WNF-019,L1,Dry,work_start,673.8329148181866,16.58513589023551,True,2,dryer,0,current_batch,91,1
+WNF-019,L2,Dry,setup_start,673.8329148181866,16.58513589023551,True,2,dryer,0,current_batch,91,1
+WNF-019,L2,Dry,work_start,674.4829148181866,16.58513589023551,True,2,dryer,0,current_batch,91,1
+WNF-020,L1,Wash,work_end,674.9177648102666,23.853403877711127,False,1,washer,0,current_batch,91,1
+WNF-020,L1,Dry,queue_enter,674.9177648102666,23.853403877711127,False,1,dryer,0,current_batch,91,1
+WNF-020,L1,Dry,setup_start,674.9177648102666,23.853403877711127,False,1,dryer,0,current_batch,91,1
+WNF-020,L1,Dry,work_start,675.5677648102666,23.853403877711127,False,1,dryer,0,current_batch,91,1
+WNF-021,L1,Wash,work_end,676.3701213846865,34.94602053916243,True,2,washer,0,current_batch,91,1
+WNF-021,L2,Wash,work_end,677.5668833785334,34.94602053916243,True,2,washer,0,current_batch,91,1
+WNF-021,L1,Dry,queue_enter,677.5668833785334,34.94602053916243,True,2,dryer,0,current_batch,91,1
+WNF-021,L2,Dry,queue_enter,677.5668833785334,34.94602053916243,True,2,dryer,0,current_batch,91,1
+WNF-021,L1,Dry,setup_start,677.5668833785334,34.94602053916243,True,2,dryer,0,current_batch,91,1
+WNF-021,L1,Dry,work_start,678.2168833785333,34.94602053916243,True,2,dryer,0,current_batch,91,1
+WNF-021,L2,Dry,setup_start,678.2168833785333,34.94602053916243,True,2,dryer,0,current_batch,91,1
+WNF-021,L2,Dry,work_start,678.8668833785333,34.94602053916243,True,2,dryer,0,current_batch,91,1
+WNF-016,,Notification release control,release,682.5461060607007,14.38328894352393,False,1,batch_gate,0,current_batch,91,1
+WNF-017,,Notification release control,release,682.5461060607007,20.930879260961984,True,2,batch_gate,0,current_batch,91,1
+WNF-018,,Notification release control,release,682.5461060607007,14.511636207934467,False,1,batch_gate,0,current_batch,91,1
+WNF-016,,Stage for collection,setup_start,682.5461060607007,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Stage for collection,work_start,682.5461060607007,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-017,,Stage for collection,setup_start,682.5461060607007,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Stage for collection,work_start,682.5461060607007,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Stage for collection,work_end,684.9478501743205,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Send readiness notification,queue_enter,684.9478501743205,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Send readiness notification,setup_start,684.9478501743205,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Send readiness notification,work_start,684.9478501743205,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-016,,Stage for collection,work_end,685.3714495553028,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Send readiness notification,queue_enter,685.3714495553028,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Send readiness notification,setup_start,685.3714495553028,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Send readiness notification,work_start,685.3714495553028,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-017,,Send readiness notification,work_end,685.7484315455271,20.930879260961984,True,2,employee,0,current_batch,91,1
+WNF-017,,Order,ready_and_notified,685.7484315455271,20.930879260961984,True,2,customer,0,current_batch,91,1
+WNF-018,,Stage for collection,setup_start,685.7484315455271,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Stage for collection,work_start,685.7484315455271,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-016,,Send readiness notification,work_end,686.3132307201702,14.38328894352393,False,1,employee,0,current_batch,91,1
+WNF-016,,Order,ready_and_notified,686.3132307201702,14.38328894352393,False,1,customer,0,current_batch,91,1
+WNF-018,,Stage for collection,work_end,688.0279235516433,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Send readiness notification,queue_enter,688.0279235516433,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Send readiness notification,setup_start,688.0279235516433,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Send readiness notification,work_start,688.0279235516433,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Send readiness notification,work_end,688.7877542203487,14.511636207934467,False,1,employee,0,current_batch,91,1
+WNF-018,,Order,ready_and_notified,688.7877542203487,14.511636207934467,False,1,customer,0,current_batch,91,1
+WNF-020,L1,Dry,work_end,716.4723450552164,23.853403877711127,False,1,dryer,0,current_batch,91,1
+WNF-020,,Fold and package,queue_enter,716.4723450552164,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,,Fold and package,setup_start,716.4723450552164,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,,Fold and package,work_start,716.9723450552164,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-019,L1,Dry,work_end,717.2267730024228,16.58513589023551,True,2,dryer,0,current_batch,91,1
+WNF-019,L2,Dry,work_end,717.8767730024227,16.58513589023551,True,2,dryer,0,current_batch,91,1
+WNF-019,,Fold and package,queue_enter,717.8767730024227,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Fold and package,setup_start,717.8767730024227,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Fold and package,work_start,718.3767730024227,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-021,L1,Dry,work_end,722.9851890137609,34.94602053916243,True,2,dryer,0,current_batch,91,1
+WNF-021,L2,Dry,work_end,723.6351890137609,34.94602053916243,True,2,dryer,0,current_batch,91,1
+WNF-021,,Fold and package,queue_enter,723.6351890137609,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-023,,Wash release control,release,723.6351890137609,20.167544649078135,False,1,batch_gate,0,current_batch,91,1
+WNF-023,,Order,production_release,723.6351890137609,20.167544649078135,False,1,control,0,current_batch,91,1
+WNF-022,,Wash release control,release,723.6351890137609,24.850141891548432,True,2,batch_gate,0,current_batch,91,1
+WNF-022,,Order,production_release,723.6351890137609,24.850141891548432,True,2,control,0,current_batch,91,1
+WNF-025,,Wash release control,release,723.6351890137609,23.4442542465423,True,2,batch_gate,0,current_batch,91,1
+WNF-025,,Order,production_release,723.6351890137609,23.4442542465423,True,2,control,0,current_batch,91,1
+WNF-019,,Fold and package,work_end,732.469054527532,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Order,production_complete,732.469054527532,16.58513589023551,True,2,control,0,current_batch,91,1
+WNF-019,,Stage for collection,queue_enter,732.469054527532,16.58513589023551,True,2,employee,3,current_batch,91,1
+WNF-019,,Notification release control,queue_enter,732.469054527532,16.58513589023551,True,2,batch_gate,0,current_batch,91,1
+WNF-021,,Fold and package,setup_start,732.469054527532,34.94602053916243,True,2,employee,3,current_batch,91,1
+WNF-021,,Fold and package,work_start,732.969054527532,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-020,,Fold and package,work_end,736.6767117050198,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,,Order,production_complete,736.6767117050198,23.853403877711127,False,1,control,0,current_batch,91,1
+WNF-020,,Stage for collection,queue_enter,736.6767117050198,23.853403877711127,False,1,employee,2,current_batch,91,1
+WNF-020,,Notification release control,queue_enter,736.6767117050198,23.853403877711127,False,1,batch_gate,0,current_batch,91,1
+WNF-023,L1,Wash,setup_start,736.6767117050198,20.167544649078135,False,1,washer,0,current_batch,91,1
+WNF-023,L1,Wash,work_start,737.8972127003734,20.167544649078135,False,1,washer,0,current_batch,91,1
+WNF-022,L1,Wash,setup_start,737.8972127003734,24.850141891548432,True,2,washer,0,current_batch,91,1
+WNF-022,L1,Wash,work_start,739.6864258890822,24.850141891548432,True,2,washer,0,current_batch,91,1
+WNF-022,L2,Wash,setup_start,739.6864258890822,24.850141891548432,True,2,washer,0,current_batch,91,1
+WNF-022,L2,Wash,work_start,741.475639077791,24.850141891548432,True,2,washer,0,current_batch,91,1
+WNF-025,L1,Wash,setup_start,741.475639077791,23.4442542465423,True,2,washer,0,current_batch,91,1
+WNF-025,L1,Wash,work_start,742.813903836986,23.4442542465423,True,2,washer,0,current_batch,91,1
+WNF-025,L2,Wash,setup_start,742.813903836986,23.4442542465423,True,2,washer,0,current_batch,91,1
+WNF-025,L2,Wash,work_start,744.152168596181,23.4442542465423,True,2,washer,0,current_batch,91,1
+WNF-021,,Fold and package,work_end,761.1280404276044,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-021,,Order,production_complete,761.1280404276044,34.94602053916243,True,2,control,0,current_batch,91,1
+WNF-021,,Stage for collection,queue_enter,761.1280404276044,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-021,,Notification release control,queue_enter,761.1280404276044,34.94602053916243,True,2,batch_gate,0,current_batch,91,1
+WNF-023,L1,Wash,work_end,764.7035889762058,20.167544649078135,False,1,washer,0,current_batch,91,1
+WNF-023,L1,Dry,queue_enter,764.7035889762058,20.167544649078135,False,1,dryer,0,current_batch,91,1
+WNF-023,L1,Dry,setup_start,764.7035889762058,20.167544649078135,False,1,dryer,0,current_batch,91,1
+WNF-023,L1,Dry,work_start,765.3535889762057,20.167544649078135,False,1,dryer,0,current_batch,91,1
+WNF-022,L1,Wash,work_end,767.6276392782836,24.850141891548432,True,2,washer,0,current_batch,91,1
+WNF-022,L2,Wash,work_end,769.4168524669924,24.850141891548432,True,2,washer,0,current_batch,91,1
+WNF-022,L1,Dry,queue_enter,769.4168524669924,24.850141891548432,True,2,dryer,0,current_batch,91,1
+WNF-022,L2,Dry,queue_enter,769.4168524669924,24.850141891548432,True,2,dryer,0,current_batch,91,1
+WNF-022,L1,Dry,setup_start,769.4168524669924,24.850141891548432,True,2,dryer,0,current_batch,91,1
+WNF-022,L1,Dry,work_start,770.0668524669924,24.850141891548432,True,2,dryer,0,current_batch,91,1
+WNF-022,L2,Dry,setup_start,770.0668524669924,24.850141891548432,True,2,dryer,0,current_batch,91,1
+WNF-022,L2,Dry,work_start,770.7168524669923,24.850141891548432,True,2,dryer,0,current_batch,91,1
+WNF-025,L1,Wash,work_end,771.5082682535493,23.4442542465423,True,2,washer,0,current_batch,91,1
+WNF-025,L2,Wash,work_end,772.8465330127443,23.4442542465423,True,2,washer,0,current_batch,91,1
+WNF-025,L1,Dry,queue_enter,772.8465330127443,23.4442542465423,True,2,dryer,0,current_batch,91,1
+WNF-025,L2,Dry,queue_enter,772.8465330127443,23.4442542465423,True,2,dryer,0,current_batch,91,1
+WNF-025,L1,Dry,setup_start,772.8465330127443,23.4442542465423,True,2,dryer,0,current_batch,91,1
+WNF-025,L1,Dry,work_start,773.4965330127443,23.4442542465423,True,2,dryer,0,current_batch,91,1
+WNF-025,L2,Dry,setup_start,773.4965330127443,23.4442542465423,True,2,dryer,0,current_batch,91,1
+WNF-025,L2,Dry,work_start,774.1465330127443,23.4442542465423,True,2,dryer,0,current_batch,91,1
+WNF-019,,Notification release control,release,777.469054527532,16.58513589023551,True,2,batch_gate,0,current_batch,91,1
+WNF-020,,Notification release control,release,777.469054527532,23.853403877711127,False,1,batch_gate,0,current_batch,91,1
+WNF-021,,Notification release control,release,777.469054527532,34.94602053916243,True,2,batch_gate,0,current_batch,91,1
+WNF-019,,Stage for collection,setup_start,777.469054527532,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Stage for collection,work_start,777.469054527532,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-020,,Stage for collection,setup_start,777.469054527532,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,,Stage for collection,work_start,777.469054527532,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,,Stage for collection,work_end,780.5068745931479,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,,Send readiness notification,queue_enter,780.5068745931479,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,,Send readiness notification,setup_start,780.5068745931479,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,,Send readiness notification,work_start,780.5068745931479,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-019,,Stage for collection,work_end,780.8898376515992,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Send readiness notification,queue_enter,780.8898376515992,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Send readiness notification,setup_start,780.8898376515992,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Send readiness notification,work_start,780.8898376515992,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-020,,Send readiness notification,work_end,781.5194812816866,23.853403877711127,False,1,employee,0,current_batch,91,1
+WNF-020,,Order,ready_and_notified,781.5194812816866,23.853403877711127,False,1,customer,0,current_batch,91,1
+WNF-021,,Stage for collection,setup_start,781.5194812816866,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-021,,Stage for collection,work_start,781.5194812816866,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-019,,Send readiness notification,work_end,782.030098692955,16.58513589023551,True,2,employee,0,current_batch,91,1
+WNF-019,,Order,ready_and_notified,782.030098692955,16.58513589023551,True,2,customer,0,current_batch,91,1
+WNF-021,,Stage for collection,work_end,785.4243935637796,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-021,,Send readiness notification,queue_enter,785.4243935637796,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-021,,Send readiness notification,setup_start,785.4243935637796,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-021,,Send readiness notification,work_start,785.4243935637796,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-021,,Send readiness notification,work_end,786.7260309911441,34.94602053916243,True,2,employee,0,current_batch,91,1
+WNF-021,,Order,ready_and_notified,786.7260309911441,34.94602053916243,True,2,customer,0,current_batch,91,1
+WNF-023,L1,Dry,work_end,806.8842253505417,20.167544649078135,False,1,dryer,0,current_batch,91,1
+WNF-023,,Fold and package,queue_enter,806.8842253505417,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Fold and package,setup_start,806.8842253505417,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Fold and package,work_start,807.3842253505417,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-022,L1,Dry,work_end,816.8152311606522,24.850141891548432,True,2,dryer,0,current_batch,91,1
+WNF-022,L2,Dry,work_end,817.4652311606521,24.850141891548432,True,2,dryer,0,current_batch,91,1
+WNF-022,,Fold and package,queue_enter,817.4652311606521,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-022,,Fold and package,setup_start,817.4652311606521,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-022,,Fold and package,work_start,817.9652311606521,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-025,L1,Dry,work_end,818.0191470793153,23.4442542465423,True,2,dryer,0,current_batch,91,1
+WNF-025,L2,Dry,work_end,818.6691470793153,23.4442542465423,True,2,dryer,0,current_batch,91,1
+WNF-025,,Fold and package,queue_enter,818.6691470793153,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-024,,Wash release control,release,818.6691470793153,20.99444659133553,True,2,batch_gate,0,current_batch,91,1
+WNF-024,,Order,production_release,818.6691470793153,20.99444659133553,True,2,control,0,current_batch,91,1
+WNF-026,,Wash release control,release,818.6691470793153,20.69411494026947,False,1,batch_gate,0,current_batch,91,1
+WNF-026,,Order,production_release,818.6691470793153,20.69411494026947,False,1,control,0,current_batch,91,1
+WNF-027,,Wash release control,release,818.6691470793153,14.691219430218238,True,2,batch_gate,0,current_batch,91,1
+WNF-027,,Order,production_release,818.6691470793153,14.691219430218238,True,2,control,0,current_batch,91,1
+WNF-023,,Fold and package,work_end,822.5729111583032,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Fold correction,queue_enter,822.5729111583032,20.167544649078135,False,1,employee,3,current_batch,91,1
+WNF-025,,Fold and package,setup_start,822.5729111583032,23.4442542465423,True,2,employee,4,current_batch,91,1
+WNF-025,,Fold and package,work_start,823.0729111583032,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-022,,Fold and package,work_end,836.6017970904311,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-022,,Order,production_complete,836.6017970904311,24.850141891548432,True,2,control,0,current_batch,91,1
+WNF-022,,Stage for collection,queue_enter,836.6017970904311,24.850141891548432,True,2,employee,3,current_batch,91,1
+WNF-022,,Notification release control,queue_enter,836.6017970904311,24.850141891548432,True,2,batch_gate,0,current_batch,91,1
+WNF-024,L1,Wash,setup_start,836.6017970904311,20.99444659133553,True,2,washer,0,current_batch,91,1
+WNF-024,L1,Wash,work_start,837.9270666883341,20.99444659133553,True,2,washer,0,current_batch,91,1
+WNF-024,L2,Wash,setup_start,837.9270666883341,20.99444659133553,True,2,washer,0,current_batch,91,1
+WNF-025,,Fold and package,work_end,839.0438791589542,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Fold correction,queue_enter,839.0438791589542,23.4442542465423,True,2,employee,2,current_batch,91,1
+WNF-026,L1,Wash,setup_start,839.0438791589542,20.69411494026947,False,1,washer,0,current_batch,91,1
+WNF-024,L2,Wash,work_start,839.2523362862371,20.99444659133553,True,2,washer,0,current_batch,91,1
+WNF-027,L1,Wash,setup_start,839.2523362862371,14.691219430218238,True,2,washer,0,current_batch,91,1
+WNF-026,L1,Wash,work_start,840.6172716041693,20.69411494026947,False,1,washer,0,current_batch,91,1
+WNF-023,,Fold correction,setup_start,840.6172716041693,20.167544649078135,False,1,employee,1,current_batch,91,1
+WNF-023,,Fold correction,work_start,840.6172716041693,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-027,L1,Wash,work_start,840.9138918689733,14.691219430218238,True,2,washer,0,current_batch,91,1
+WNF-027,L2,Wash,setup_start,840.9138918689733,14.691219430218238,True,2,washer,0,current_batch,91,1
+WNF-027,L2,Wash,work_start,842.5754474517096,14.691219430218238,True,2,washer,0,current_batch,91,1
+WNF-025,,Fold correction,setup_start,842.5754474517096,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Fold correction,work_start,842.5754474517096,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-023,,Fold correction,work_end,845.3899389493781,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Order,production_complete,845.3899389493781,20.167544649078135,False,1,control,0,current_batch,91,1
+WNF-023,,Stage for collection,queue_enter,845.3899389493781,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Notification release control,queue_enter,845.3899389493781,20.167544649078135,False,1,batch_gate,0,current_batch,91,1
+WNF-025,,Fold correction,work_end,849.213708215129,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Order,production_complete,849.213708215129,23.4442542465423,True,2,control,0,current_batch,91,1
+WNF-025,,Stage for collection,queue_enter,849.213708215129,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Notification release control,queue_enter,849.213708215129,23.4442542465423,True,2,batch_gate,0,current_batch,91,1
+WNF-024,L1,Wash,work_end,867.8592483248324,20.99444659133553,True,2,washer,0,current_batch,91,1
+WNF-026,L1,Wash,work_end,868.8118584547299,20.69411494026947,False,1,washer,0,current_batch,91,1
+WNF-026,L1,Dry,queue_enter,868.8118584547299,20.69411494026947,False,1,dryer,0,current_batch,91,1
+WNF-026,L1,Dry,setup_start,868.8118584547299,20.69411494026947,False,1,dryer,0,current_batch,91,1
+WNF-024,L2,Wash,work_end,869.1845179227354,20.99444659133553,True,2,washer,0,current_batch,91,1
+WNF-024,L1,Dry,queue_enter,869.1845179227354,20.99444659133553,True,2,dryer,0,current_batch,91,1
+WNF-024,L2,Dry,queue_enter,869.1845179227354,20.99444659133553,True,2,dryer,0,current_batch,91,1
+WNF-024,L1,Dry,setup_start,869.1845179227354,20.99444659133553,True,2,dryer,0,current_batch,91,1
+WNF-026,L1,Dry,work_start,869.4618584547298,20.69411494026947,False,1,dryer,0,current_batch,91,1
+WNF-024,L1,Dry,work_start,869.8345179227354,20.99444659133553,True,2,dryer,0,current_batch,91,1
+WNF-024,L2,Dry,setup_start,869.8345179227354,20.99444659133553,True,2,dryer,0,current_batch,91,1
+WNF-024,L2,Dry,work_start,870.4845179227353,20.99444659133553,True,2,dryer,0,current_batch,91,1
+WNF-027,L1,Wash,work_end,872.3436838867253,14.691219430218238,True,2,washer,0,current_batch,91,1
+WNF-027,L2,Wash,work_end,874.0052394694616,14.691219430218238,True,2,washer,0,current_batch,91,1
+WNF-027,L1,Dry,queue_enter,874.0052394694616,14.691219430218238,True,2,dryer,0,current_batch,91,1
+WNF-027,L2,Dry,queue_enter,874.0052394694616,14.691219430218238,True,2,dryer,0,current_batch,91,1
+WNF-027,L1,Dry,setup_start,874.0052394694616,14.691219430218238,True,2,dryer,0,current_batch,91,1
+WNF-027,L1,Dry,work_start,874.6552394694615,14.691219430218238,True,2,dryer,0,current_batch,91,1
+WNF-027,L2,Dry,setup_start,874.6552394694615,14.691219430218238,True,2,dryer,0,current_batch,91,1
+WNF-027,L2,Dry,work_start,875.3052394694615,14.691219430218238,True,2,dryer,0,current_batch,91,1
+WNF-022,,Notification release control,release,881.6017970904311,24.850141891548432,True,2,batch_gate,0,current_batch,91,1
+WNF-023,,Notification release control,release,881.6017970904311,20.167544649078135,False,1,batch_gate,0,current_batch,91,1
+WNF-025,,Notification release control,release,881.6017970904311,23.4442542465423,True,2,batch_gate,0,current_batch,91,1
+WNF-022,,Stage for collection,setup_start,881.6017970904311,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-022,,Stage for collection,work_start,881.6017970904311,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-023,,Stage for collection,setup_start,881.6017970904311,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Stage for collection,work_start,881.6017970904311,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Stage for collection,work_end,884.2966997164763,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Send readiness notification,queue_enter,884.2966997164763,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Send readiness notification,setup_start,884.2966997164763,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Send readiness notification,work_start,884.2966997164763,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-022,,Stage for collection,work_end,884.9325076679427,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-022,,Send readiness notification,queue_enter,884.9325076679427,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-022,,Send readiness notification,setup_start,884.9325076679427,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-022,,Send readiness notification,work_start,884.9325076679427,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-023,,Send readiness notification,work_end,885.1950005918247,20.167544649078135,False,1,employee,0,current_batch,91,1
+WNF-023,,Order,ready_and_notified,885.1950005918247,20.167544649078135,False,1,customer,0,current_batch,91,1
+WNF-025,,Stage for collection,setup_start,885.1950005918247,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Stage for collection,work_start,885.1950005918247,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-022,,Send readiness notification,work_end,886.0427445271131,24.850141891548432,True,2,employee,0,current_batch,91,1
+WNF-022,,Order,ready_and_notified,886.0427445271131,24.850141891548432,True,2,customer,0,current_batch,91,1
+WNF-025,,Stage for collection,work_end,888.3199328843597,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Send readiness notification,queue_enter,888.3199328843597,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Send readiness notification,setup_start,888.3199328843597,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Send readiness notification,work_start,888.3199328843597,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Send readiness notification,work_end,889.3615769818713,23.4442542465423,True,2,employee,0,current_batch,91,1
+WNF-025,,Order,ready_and_notified,889.3615769818713,23.4442542465423,True,2,customer,0,current_batch,91,1
+WNF-027,L1,Dry,work_end,915.0781059528476,14.691219430218238,True,2,dryer,0,current_batch,91,1
+WNF-026,L1,Dry,work_end,915.2116051992459,20.69411494026947,False,1,dryer,0,current_batch,91,1
+WNF-026,,Fold and package,queue_enter,915.2116051992459,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,,Fold and package,setup_start,915.2116051992459,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,,Fold and package,work_start,915.7116051992459,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-027,L2,Dry,work_end,915.7281059528476,14.691219430218238,True,2,dryer,0,current_batch,91,1
+WNF-027,,Fold and package,queue_enter,915.7281059528476,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,,Fold and package,setup_start,915.7281059528476,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,,Fold and package,work_start,916.2281059528476,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-024,L1,Dry,work_end,919.2509387444738,20.99444659133553,True,2,dryer,0,current_batch,91,1
+WNF-024,L2,Dry,work_end,919.9009387444738,20.99444659133553,True,2,dryer,0,current_batch,91,1
+WNF-024,,Fold and package,queue_enter,919.9009387444738,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-028,,Wash release control,release,919.9009387444738,15.77547445527074,True,2,batch_gate,0,current_batch,91,1
+WNF-028,,Order,production_release,919.9009387444738,15.77547445527074,True,2,control,0,current_batch,91,1
+WNF-029,,Wash release control,release,919.9009387444738,17.017527416761233,True,2,batch_gate,0,current_batch,91,1
+WNF-029,,Order,production_release,919.9009387444738,17.017527416761233,True,2,control,0,current_batch,91,1
+WNF-030,,Wash release control,release,919.9009387444738,30.97378596609727,False,2,batch_gate,0,current_batch,91,1
+WNF-030,,Order,production_release,919.9009387444738,30.97378596609727,False,2,control,0,current_batch,91,1
+WNF-027,,Fold and package,work_end,927.6392789862102,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,,Order,production_complete,927.6392789862102,14.691219430218238,True,2,control,0,current_batch,91,1
+WNF-027,,Stage for collection,queue_enter,927.6392789862102,14.691219430218238,True,2,employee,3,current_batch,91,1
+WNF-027,,Notification release control,queue_enter,927.6392789862102,14.691219430218238,True,2,batch_gate,0,current_batch,91,1
+WNF-024,,Fold and package,setup_start,927.6392789862102,20.99444659133553,True,2,employee,3,current_batch,91,1
+WNF-026,,Fold and package,work_end,927.7366241702466,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,,Order,production_complete,927.7366241702466,20.69411494026947,False,1,control,0,current_batch,91,1
+WNF-026,,Stage for collection,queue_enter,927.7366241702466,20.69411494026947,False,1,employee,2,current_batch,91,1
+WNF-026,,Notification release control,queue_enter,927.7366241702466,20.69411494026947,False,1,batch_gate,0,current_batch,91,1
+WNF-028,L1,Wash,setup_start,927.7366241702466,15.77547445527074,True,2,washer,0,current_batch,91,1
+WNF-024,,Fold and package,work_start,928.1392789862102,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-028,L1,Wash,work_start,929.3070231686477,15.77547445527074,True,2,washer,0,current_batch,91,1
+WNF-028,L2,Wash,setup_start,929.3070231686477,15.77547445527074,True,2,washer,0,current_batch,91,1
+WNF-028,L2,Wash,work_start,930.8774221670487,15.77547445527074,True,2,washer,0,current_batch,91,1
+WNF-029,L1,Wash,setup_start,930.8774221670487,17.017527416761233,True,2,washer,0,current_batch,91,1
+WNF-029,L1,Wash,work_start,932.3521671407933,17.017527416761233,True,2,washer,0,current_batch,91,1
+WNF-029,L2,Wash,setup_start,932.3521671407933,17.017527416761233,True,2,washer,0,current_batch,91,1
+WNF-029,L2,Wash,work_start,933.8269121145379,17.017527416761233,True,2,washer,0,current_batch,91,1
+WNF-030,L1,Wash,setup_start,933.8269121145379,30.97378596609727,False,2,washer,0,current_batch,91,1
+WNF-030,L1,Wash,work_start,935.2111998312276,30.97378596609727,False,2,washer,0,current_batch,91,1
+WNF-030,L2,Wash,setup_start,935.2111998312276,30.97378596609727,False,2,washer,0,current_batch,91,1
+WNF-030,L2,Wash,work_start,936.5954875479174,30.97378596609727,False,2,washer,0,current_batch,91,1
+WNF-024,,Fold and package,work_end,943.2106412253634,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Fold correction,queue_enter,943.2106412253634,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Fold correction,setup_start,943.2106412253634,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Fold correction,work_start,943.2106412253634,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Fold correction,work_end,947.8383648738757,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Order,production_complete,947.8383648738757,20.99444659133553,True,2,control,0,current_batch,91,1
+WNF-024,,Stage for collection,queue_enter,947.8383648738757,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Notification release control,queue_enter,947.8383648738757,20.99444659133553,True,2,batch_gate,0,current_batch,91,1
+WNF-028,L1,Wash,work_end,958.9274978880175,15.77547445527074,True,2,washer,0,current_batch,91,1
+WNF-029,L1,Wash,work_end,960.1187658088606,17.017527416761233,True,2,washer,0,current_batch,91,1
+WNF-028,L2,Wash,work_end,960.4978968864185,15.77547445527074,True,2,washer,0,current_batch,91,1
+WNF-028,L1,Dry,queue_enter,960.4978968864185,15.77547445527074,True,2,dryer,0,current_batch,91,1
+WNF-028,L2,Dry,queue_enter,960.4978968864185,15.77547445527074,True,2,dryer,0,current_batch,91,1
+WNF-028,L1,Dry,setup_start,960.4978968864185,15.77547445527074,True,2,dryer,0,current_batch,91,1
+WNF-028,L1,Dry,work_start,961.1478968864185,15.77547445527074,True,2,dryer,0,current_batch,91,1
+WNF-028,L2,Dry,setup_start,961.1478968864185,15.77547445527074,True,2,dryer,0,current_batch,91,1
+WNF-029,L2,Wash,work_end,961.5935107826052,17.017527416761233,True,2,washer,0,current_batch,91,1
+WNF-029,L1,Dry,queue_enter,961.5935107826052,17.017527416761233,True,2,dryer,0,current_batch,91,1
+WNF-029,L2,Dry,queue_enter,961.5935107826052,17.017527416761233,True,2,dryer,0,current_batch,91,1
+WNF-029,L1,Dry,setup_start,961.5935107826052,17.017527416761233,True,2,dryer,0,current_batch,91,1
+WNF-028,L2,Dry,work_start,961.7978968864185,15.77547445527074,True,2,dryer,0,current_batch,91,1
+WNF-029,L1,Dry,work_start,962.2435107826052,17.017527416761233,True,2,dryer,0,current_batch,91,1
+WNF-029,L2,Dry,setup_start,962.2435107826052,17.017527416761233,True,2,dryer,0,current_batch,91,1
+WNF-029,L2,Dry,work_start,962.8935107826052,17.017527416761233,True,2,dryer,0,current_batch,91,1
+WNF-030,L1,Wash,work_end,966.0653358503196,30.97378596609727,False,2,washer,0,current_batch,91,1
+WNF-030,L2,Wash,work_end,967.4496235670093,30.97378596609727,False,2,washer,0,current_batch,91,1
+WNF-030,L1,Dry,queue_enter,967.4496235670093,30.97378596609727,False,2,dryer,0,current_batch,91,1
+WNF-030,L2,Dry,queue_enter,967.4496235670093,30.97378596609727,False,2,dryer,0,current_batch,91,1
+WNF-030,L1,Dry,setup_start,967.4496235670093,30.97378596609727,False,2,dryer,0,current_batch,91,1
+WNF-030,L1,Dry,work_start,968.0996235670093,30.97378596609727,False,2,dryer,0,current_batch,91,1
+WNF-030,L2,Dry,setup_start,968.0996235670093,30.97378596609727,False,2,dryer,0,current_batch,91,1
+WNF-030,L2,Dry,work_start,968.7496235670093,30.97378596609727,False,2,dryer,0,current_batch,91,1
+WNF-027,,Notification release control,release,972.6392789862102,14.691219430218238,True,2,batch_gate,0,current_batch,91,1
+WNF-026,,Notification release control,release,972.6392789862102,20.69411494026947,False,1,batch_gate,0,current_batch,91,1
+WNF-024,,Notification release control,release,972.6392789862102,20.99444659133553,True,2,batch_gate,0,current_batch,91,1
+WNF-027,,Stage for collection,setup_start,972.6392789862102,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,,Stage for collection,work_start,972.6392789862102,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-026,,Stage for collection,setup_start,972.6392789862102,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,,Stage for collection,work_start,972.6392789862102,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-027,,Stage for collection,work_end,975.5933213828812,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,,Send readiness notification,queue_enter,975.5933213828812,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,,Send readiness notification,setup_start,975.5933213828812,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,,Send readiness notification,work_start,975.5933213828812,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-026,,Stage for collection,work_end,976.0037893503188,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,,Send readiness notification,queue_enter,976.0037893503188,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,,Send readiness notification,setup_start,976.0037893503188,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,,Send readiness notification,work_start,976.0037893503188,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-027,,Send readiness notification,work_end,976.5780021817716,14.691219430218238,True,2,employee,0,current_batch,91,1
+WNF-027,,Order,ready_and_notified,976.5780021817716,14.691219430218238,True,2,customer,0,current_batch,91,1
+WNF-024,,Stage for collection,setup_start,976.5780021817716,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Stage for collection,work_start,976.5780021817716,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-026,,Send readiness notification,work_end,977.1252928050217,20.69411494026947,False,1,employee,0,current_batch,91,1
+WNF-026,,Order,ready_and_notified,977.1252928050217,20.69411494026947,False,1,customer,0,current_batch,91,1
+WNF-024,,Stage for collection,work_end,979.5379147371937,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Send readiness notification,queue_enter,979.5379147371937,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Send readiness notification,setup_start,979.5379147371937,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Send readiness notification,work_start,979.5379147371937,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Send readiness notification,work_end,980.5245522556677,20.99444659133553,True,2,employee,0,current_batch,91,1
+WNF-024,,Order,ready_and_notified,980.5245522556677,20.99444659133553,True,2,customer,0,current_batch,91,1
+WNF-028,L1,Dry,work_end,1004.5100620868603,15.77547445527074,True,2,dryer,0,current_batch,91,1
+WNF-028,L2,Dry,work_end,1005.1600620868603,15.77547445527074,True,2,dryer,0,current_batch,91,1
+WNF-028,,Fold and package,queue_enter,1005.1600620868603,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Fold and package,setup_start,1005.1600620868603,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Fold and package,work_start,1005.6600620868603,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-029,L1,Dry,work_end,1007.3913153226761,17.017527416761233,True,2,dryer,0,current_batch,91,1
+WNF-029,L2,Dry,work_end,1008.041315322676,17.017527416761233,True,2,dryer,0,current_batch,91,1
+WNF-029,,Fold and package,queue_enter,1008.041315322676,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Fold and package,setup_start,1008.041315322676,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Fold and package,work_start,1008.541315322676,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-030,L1,Dry,work_end,1013.7615166025512,30.97378596609727,False,2,dryer,0,current_batch,91,1
+WNF-030,L2,Dry,work_end,1014.4115166025512,30.97378596609727,False,2,dryer,0,current_batch,91,1
+WNF-030,,Fold and package,queue_enter,1014.4115166025512,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-032,,Wash release control,release,1014.4115166025512,13.453461101918526,True,2,batch_gate,0,current_batch,91,1
+WNF-032,,Order,production_release,1014.4115166025512,13.453461101918526,True,2,control,0,current_batch,91,1
+WNF-031,,Wash release control,release,1014.4115166025512,14.007721955813448,False,1,batch_gate,0,current_batch,91,1
+WNF-031,,Order,production_release,1014.4115166025512,14.007721955813448,False,1,control,0,current_batch,91,1
+WNF-033,,Wash release control,release,1014.4115166025512,25.4700438775615,False,2,batch_gate,0,current_batch,91,1
+WNF-033,,Order,production_release,1014.4115166025512,25.4700438775615,False,2,control,0,current_batch,91,1
+WNF-028,,Fold and package,work_end,1022.0434567119381,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Order,production_complete,1022.0434567119381,15.77547445527074,True,2,control,0,current_batch,91,1
+WNF-028,,Stage for collection,queue_enter,1022.0434567119381,15.77547445527074,True,2,employee,3,current_batch,91,1
+WNF-028,,Notification release control,queue_enter,1022.0434567119381,15.77547445527074,True,2,batch_gate,0,current_batch,91,1
+WNF-030,,Fold and package,setup_start,1022.0434567119381,30.97378596609727,False,2,employee,3,current_batch,91,1
+WNF-030,,Fold and package,work_start,1022.5434567119381,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-029,,Fold and package,work_end,1025.4908461080242,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Order,production_complete,1025.4908461080242,17.017527416761233,True,2,control,0,current_batch,91,1
+WNF-029,,Stage for collection,queue_enter,1025.4908461080242,17.017527416761233,True,2,employee,2,current_batch,91,1
+WNF-029,,Notification release control,queue_enter,1025.4908461080242,17.017527416761233,True,2,batch_gate,0,current_batch,91,1
+WNF-032,L1,Wash,setup_start,1025.4908461080242,13.453461101918526,True,2,washer,0,current_batch,91,1
+WNF-032,L1,Wash,work_start,1027.0473172842712,13.453461101918526,True,2,washer,0,current_batch,91,1
+WNF-032,L2,Wash,setup_start,1027.0473172842712,13.453461101918526,True,2,washer,0,current_batch,91,1
+WNF-032,L2,Wash,work_start,1028.6037884605182,13.453461101918526,True,2,washer,0,current_batch,91,1
+WNF-031,L1,Wash,setup_start,1028.6037884605182,14.007721955813448,False,1,washer,0,current_batch,91,1
+WNF-031,L1,Wash,work_start,1029.7114826169152,14.007721955813448,False,1,washer,0,current_batch,91,1
+WNF-033,L1,Wash,setup_start,1029.7114826169152,25.4700438775615,False,2,washer,0,current_batch,91,1
+WNF-033,L1,Wash,work_start,1031.687136965878,25.4700438775615,False,2,washer,0,current_batch,91,1
+WNF-033,L2,Wash,setup_start,1031.687136965878,25.4700438775615,False,2,washer,0,current_batch,91,1
+WNF-033,L2,Wash,work_start,1033.6627913148407,25.4700438775615,False,2,washer,0,current_batch,91,1
+WNF-030,,Fold and package,work_end,1042.9953995711712,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Order,production_complete,1042.9953995711712,30.97378596609727,False,2,control,0,current_batch,91,1
+WNF-030,,Stage for collection,queue_enter,1042.9953995711712,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Notification release control,queue_enter,1042.9953995711712,30.97378596609727,False,2,batch_gate,0,current_batch,91,1
+WNF-032,L1,Wash,work_end,1060.7042509072107,13.453461101918526,True,2,washer,0,current_batch,91,1
+WNF-031,L1,Wash,work_end,1061.0819900716451,14.007721955813448,False,1,washer,0,current_batch,91,1
+WNF-031,L1,Dry,queue_enter,1061.0819900716451,14.007721955813448,False,1,dryer,0,current_batch,91,1
+WNF-031,L1,Dry,setup_start,1061.0819900716451,14.007721955813448,False,1,dryer,0,current_batch,91,1
+WNF-031,L1,Dry,work_start,1061.7319900716452,14.007721955813448,False,1,dryer,0,current_batch,91,1
+WNF-032,L2,Wash,work_end,1062.2607220834577,13.453461101918526,True,2,washer,0,current_batch,91,1
+WNF-032,L1,Dry,queue_enter,1062.2607220834577,13.453461101918526,True,2,dryer,0,current_batch,91,1
+WNF-032,L2,Dry,queue_enter,1062.2607220834577,13.453461101918526,True,2,dryer,0,current_batch,91,1
+WNF-032,L1,Dry,setup_start,1062.2607220834577,13.453461101918526,True,2,dryer,0,current_batch,91,1
+WNF-032,L1,Dry,work_start,1062.9107220834578,13.453461101918526,True,2,dryer,0,current_batch,91,1
+WNF-032,L2,Dry,setup_start,1062.9107220834578,13.453461101918526,True,2,dryer,0,current_batch,91,1
+WNF-032,L2,Dry,work_start,1063.560722083458,13.453461101918526,True,2,dryer,0,current_batch,91,1
+WNF-033,L1,Wash,work_end,1063.590335603345,25.4700438775615,False,2,washer,0,current_batch,91,1
+WNF-033,L2,Wash,work_end,1065.5659899523077,25.4700438775615,False,2,washer,0,current_batch,91,1
+WNF-033,L1,Dry,queue_enter,1065.5659899523077,25.4700438775615,False,2,dryer,0,current_batch,91,1
+WNF-033,L2,Dry,queue_enter,1065.5659899523077,25.4700438775615,False,2,dryer,0,current_batch,91,1
+WNF-033,L1,Dry,setup_start,1065.5659899523077,25.4700438775615,False,2,dryer,0,current_batch,91,1
+WNF-033,L1,Dry,work_start,1066.2159899523078,25.4700438775615,False,2,dryer,0,current_batch,91,1
+WNF-033,L2,Dry,setup_start,1066.2159899523078,25.4700438775615,False,2,dryer,0,current_batch,91,1
+WNF-033,L2,Dry,work_start,1066.865989952308,25.4700438775615,False,2,dryer,0,current_batch,91,1
+WNF-028,,Notification release control,release,1067.0434567119382,15.77547445527074,True,2,batch_gate,0,current_batch,91,1
+WNF-029,,Notification release control,release,1067.0434567119382,17.017527416761233,True,2,batch_gate,0,current_batch,91,1
+WNF-030,,Notification release control,release,1067.0434567119382,30.97378596609727,False,2,batch_gate,0,current_batch,91,1
+WNF-028,,Stage for collection,setup_start,1067.0434567119382,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Stage for collection,work_start,1067.0434567119382,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-029,,Stage for collection,setup_start,1067.0434567119382,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Stage for collection,work_start,1067.0434567119382,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-028,,Stage for collection,work_end,1070.0926123449751,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Send readiness notification,queue_enter,1070.0926123449751,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Send readiness notification,setup_start,1070.0926123449751,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Send readiness notification,work_start,1070.0926123449751,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-029,,Stage for collection,work_end,1070.1360932197729,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Send readiness notification,queue_enter,1070.1360932197729,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Send readiness notification,setup_start,1070.1360932197729,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Send readiness notification,work_start,1070.1360932197729,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-028,,Send readiness notification,work_end,1071.1089975559873,15.77547445527074,True,2,employee,0,current_batch,91,1
+WNF-028,,Order,ready_and_notified,1071.1089975559873,15.77547445527074,True,2,customer,0,current_batch,91,1
+WNF-030,,Stage for collection,setup_start,1071.1089975559873,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Stage for collection,work_start,1071.1089975559873,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-029,,Send readiness notification,work_end,1071.1669720557177,17.017527416761233,True,2,employee,0,current_batch,91,1
+WNF-029,,Order,ready_and_notified,1071.1669720557177,17.017527416761233,True,2,customer,0,current_batch,91,1
+WNF-030,,Stage for collection,work_end,1074.0831666521503,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Send readiness notification,queue_enter,1074.0831666521503,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Send readiness notification,setup_start,1074.0831666521503,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Send readiness notification,work_start,1074.0831666521503,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Send readiness notification,work_end,1075.0745563508715,30.97378596609727,False,2,employee,0,current_batch,91,1
+WNF-030,,Order,ready_and_notified,1075.0745563508715,30.97378596609727,False,2,customer,0,current_batch,91,1
+WNF-032,L1,Dry,work_end,1108.6878423689825,13.453461101918526,True,2,dryer,0,current_batch,91,1
+WNF-031,L1,Dry,work_end,1108.849901419049,14.007721955813448,False,1,dryer,0,current_batch,91,1
+WNF-031,,Fold and package,queue_enter,1108.849901419049,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,,Fold and package,setup_start,1108.849901419049,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-032,L2,Dry,work_end,1109.3378423689826,13.453461101918526,True,2,dryer,0,current_batch,91,1
+WNF-032,,Fold and package,queue_enter,1109.3378423689826,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Fold and package,setup_start,1109.3378423689826,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-031,,Fold and package,work_start,1109.349901419049,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-032,,Fold and package,work_start,1109.8378423689826,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-033,L1,Dry,work_end,1110.1393615521965,25.4700438775615,False,2,dryer,0,current_batch,91,1
+WNF-033,L2,Dry,work_end,1110.7893615521966,25.4700438775615,False,2,dryer,0,current_batch,91,1
+WNF-033,,Fold and package,queue_enter,1110.7893615521966,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-034,,Wash release control,release,1110.7893615521966,36.69192079232264,True,2,batch_gate,0,current_batch,91,1
+WNF-034,,Order,production_release,1110.7893615521966,36.69192079232264,True,2,control,0,current_batch,91,1
+WNF-035,,Wash release control,release,1110.7893615521966,19.04947828134087,True,2,batch_gate,0,current_batch,91,1
+WNF-035,,Order,production_release,1110.7893615521966,19.04947828134087,True,2,control,0,current_batch,91,1
+WNF-036,,Wash release control,release,1110.7893615521966,18.560521431419538,True,2,batch_gate,0,current_batch,91,1
+WNF-036,,Order,production_release,1110.7893615521966,18.560521431419538,True,2,control,0,current_batch,91,1
+WNF-032,,Fold and package,work_end,1122.3903218283033,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Order,production_complete,1122.3903218283033,13.453461101918526,True,2,control,0,current_batch,91,1
+WNF-032,,Stage for collection,queue_enter,1122.3903218283033,13.453461101918526,True,2,employee,3,current_batch,91,1
+WNF-032,,Notification release control,queue_enter,1122.3903218283033,13.453461101918526,True,2,batch_gate,0,current_batch,91,1
+WNF-033,,Fold and package,setup_start,1122.3903218283033,25.4700438775615,False,2,employee,3,current_batch,91,1
+WNF-033,,Fold and package,work_start,1122.8903218283033,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-031,,Fold and package,work_end,1124.081293141221,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,,Order,production_complete,1124.081293141221,14.007721955813448,False,1,control,0,current_batch,91,1
+WNF-031,,Stage for collection,queue_enter,1124.081293141221,14.007721955813448,False,1,employee,2,current_batch,91,1
+WNF-031,,Notification release control,queue_enter,1124.081293141221,14.007721955813448,False,1,batch_gate,0,current_batch,91,1
+WNF-034,L1,Wash,setup_start,1124.081293141221,36.69192079232264,True,2,washer,0,current_batch,91,1
+WNF-034,L1,Wash,work_start,1125.3134084467733,36.69192079232264,True,2,washer,0,current_batch,91,1
+WNF-034,L2,Wash,setup_start,1125.3134084467733,36.69192079232264,True,2,washer,0,current_batch,91,1
+WNF-034,L2,Wash,work_start,1126.5455237523256,36.69192079232264,True,2,washer,0,current_batch,91,1
+WNF-035,L1,Wash,setup_start,1126.5455237523256,19.04947828134087,True,2,washer,0,current_batch,91,1
+WNF-035,L1,Wash,work_start,1128.0520449664475,19.04947828134087,True,2,washer,0,current_batch,91,1
+WNF-035,L2,Wash,setup_start,1128.0520449664475,19.04947828134087,True,2,washer,0,current_batch,91,1
+WNF-035,L2,Wash,work_start,1129.5585661805694,19.04947828134087,True,2,washer,0,current_batch,91,1
+WNF-036,L1,Wash,setup_start,1129.5585661805694,18.560521431419538,True,2,washer,0,current_batch,91,1
+WNF-036,L1,Wash,work_start,1131.5477397071804,18.560521431419538,True,2,washer,0,current_batch,91,1
+WNF-036,L2,Wash,setup_start,1131.5477397071804,18.560521431419538,True,2,washer,0,current_batch,91,1
+WNF-036,L2,Wash,work_start,1133.5369132337914,18.560521431419538,True,2,washer,0,current_batch,91,1
+WNF-033,,Fold and package,work_end,1138.0629347220704,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Order,production_complete,1138.0629347220704,25.4700438775615,False,2,control,0,current_batch,91,1
+WNF-033,,Stage for collection,queue_enter,1138.0629347220704,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Notification release control,queue_enter,1138.0629347220704,25.4700438775615,False,2,batch_gate,0,current_batch,91,1
+WNF-034,L1,Wash,work_end,1156.8347251636885,36.69192079232264,True,2,washer,0,current_batch,91,1
+WNF-034,L2,Wash,work_end,1158.0668404692408,36.69192079232264,True,2,washer,0,current_batch,91,1
+WNF-034,L1,Dry,queue_enter,1158.0668404692408,36.69192079232264,True,2,dryer,0,current_batch,91,1
+WNF-034,L2,Dry,queue_enter,1158.0668404692408,36.69192079232264,True,2,dryer,0,current_batch,91,1
+WNF-034,L1,Dry,setup_start,1158.0668404692408,36.69192079232264,True,2,dryer,0,current_batch,91,1
+WNF-035,L1,Wash,work_end,1158.594802955157,19.04947828134087,True,2,washer,0,current_batch,91,1
+WNF-034,L1,Dry,work_start,1158.7168404692409,36.69192079232264,True,2,dryer,0,current_batch,91,1
+WNF-034,L2,Dry,setup_start,1158.7168404692409,36.69192079232264,True,2,dryer,0,current_batch,91,1
+WNF-034,L2,Dry,work_start,1159.366840469241,36.69192079232264,True,2,dryer,0,current_batch,91,1
+WNF-035,L2,Wash,work_end,1160.101324169279,19.04947828134087,True,2,washer,0,current_batch,91,1
+WNF-035,L1,Dry,queue_enter,1160.101324169279,19.04947828134087,True,2,dryer,0,current_batch,91,1
+WNF-035,L2,Dry,queue_enter,1160.101324169279,19.04947828134087,True,2,dryer,0,current_batch,91,1
+WNF-035,L1,Dry,setup_start,1160.101324169279,19.04947828134087,True,2,dryer,0,current_batch,91,1
+WNF-035,L1,Dry,work_start,1160.751324169279,19.04947828134087,True,2,dryer,0,current_batch,91,1
+WNF-035,L2,Dry,setup_start,1160.751324169279,19.04947828134087,True,2,dryer,0,current_batch,91,1
+WNF-035,L2,Dry,work_start,1161.4013241692792,19.04947828134087,True,2,dryer,0,current_batch,91,1
+WNF-036,L1,Wash,work_end,1164.0892464445105,18.560521431419538,True,2,washer,0,current_batch,91,1
+WNF-036,L2,Wash,work_end,1166.0784199711215,18.560521431419538,True,2,washer,0,current_batch,91,1
+WNF-036,L1,Dry,queue_enter,1166.0784199711215,18.560521431419538,True,2,dryer,0,current_batch,91,1
+WNF-036,L2,Dry,queue_enter,1166.0784199711215,18.560521431419538,True,2,dryer,0,current_batch,91,1
+WNF-036,L1,Dry,setup_start,1166.0784199711215,18.560521431419538,True,2,dryer,0,current_batch,91,1
+WNF-036,L1,Dry,work_start,1166.7284199711216,18.560521431419538,True,2,dryer,0,current_batch,91,1
+WNF-036,L2,Dry,setup_start,1166.7284199711216,18.560521431419538,True,2,dryer,0,current_batch,91,1
+WNF-036,L2,Dry,work_start,1167.3784199711217,18.560521431419538,True,2,dryer,0,current_batch,91,1
+WNF-032,,Notification release control,release,1167.3903218283033,13.453461101918526,True,2,batch_gate,0,current_batch,91,1
+WNF-031,,Notification release control,release,1167.3903218283033,14.007721955813448,False,1,batch_gate,0,current_batch,91,1
+WNF-033,,Notification release control,release,1167.3903218283033,25.4700438775615,False,2,batch_gate,0,current_batch,91,1
+WNF-032,,Stage for collection,setup_start,1167.3903218283033,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Stage for collection,work_start,1167.3903218283033,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-031,,Stage for collection,setup_start,1167.3903218283033,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,,Stage for collection,work_start,1167.3903218283033,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-032,,Stage for collection,work_end,1169.7917546204917,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Send readiness notification,queue_enter,1169.7917546204917,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Send readiness notification,setup_start,1169.7917546204917,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Send readiness notification,work_start,1169.7917546204917,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Send readiness notification,work_end,1170.592232217888,13.453461101918526,True,2,employee,0,current_batch,91,1
+WNF-032,,Order,ready_and_notified,1170.592232217888,13.453461101918526,True,2,customer,0,current_batch,91,1
+WNF-033,,Stage for collection,setup_start,1170.592232217888,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Stage for collection,work_start,1170.592232217888,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-031,,Stage for collection,work_end,1170.7656038111359,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,,Send readiness notification,queue_enter,1170.7656038111359,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,,Send readiness notification,setup_start,1170.7656038111359,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,,Send readiness notification,work_start,1170.7656038111359,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,,Send readiness notification,work_end,1171.8906978054133,14.007721955813448,False,1,employee,0,current_batch,91,1
+WNF-031,,Order,ready_and_notified,1171.8906978054133,14.007721955813448,False,1,customer,0,current_batch,91,1
+WNF-033,,Stage for collection,work_end,1173.56231402595,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Send readiness notification,queue_enter,1173.56231402595,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Send readiness notification,setup_start,1173.56231402595,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Send readiness notification,work_start,1173.56231402595,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Send readiness notification,work_end,1174.552341295304,25.4700438775615,False,2,employee,0,current_batch,91,1
+WNF-033,,Order,ready_and_notified,1174.552341295304,25.4700438775615,False,2,customer,0,current_batch,91,1
+WNF-035,L1,Dry,work_end,1204.3294940533926,19.04947828134087,True,2,dryer,0,current_batch,91,1
+WNF-035,L2,Dry,work_end,1204.9794940533927,19.04947828134087,True,2,dryer,0,current_batch,91,1
+WNF-035,,Fold and package,queue_enter,1204.9794940533927,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-035,,Fold and package,setup_start,1204.9794940533927,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-035,,Fold and package,work_start,1205.4794940533927,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-034,L1,Dry,work_end,1206.7294762301315,36.69192079232264,True,2,dryer,0,current_batch,91,1
+WNF-034,L2,Dry,work_end,1207.3794762301316,36.69192079232264,True,2,dryer,0,current_batch,91,1
+WNF-034,,Fold and package,queue_enter,1207.3794762301316,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-034,,Fold and package,setup_start,1207.3794762301316,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-036,L1,Dry,work_end,1207.7409254349059,18.560521431419538,True,2,dryer,0,current_batch,91,1
+WNF-034,,Fold and package,work_start,1207.8794762301316,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-036,L2,Dry,work_end,1208.390925434906,18.560521431419538,True,2,dryer,0,current_batch,91,1
+WNF-036,,Fold and package,queue_enter,1208.390925434906,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-037,,Wash release control,release,1208.390925434906,13.057941978041093,False,1,batch_gate,0,current_batch,91,1
+WNF-037,,Order,production_release,1208.390925434906,13.057941978041093,False,1,control,0,current_batch,91,1
+WNF-038,,Wash release control,release,1208.390925434906,10.334709537910664,False,1,batch_gate,0,current_batch,91,1
+WNF-038,,Order,production_release,1208.390925434906,10.334709537910664,False,1,control,0,current_batch,91,1
+WNF-039,,Wash release control,release,1208.390925434906,19.61126746687039,True,2,batch_gate,0,current_batch,91,1
+WNF-039,,Order,production_release,1208.390925434906,19.61126746687039,True,2,control,0,current_batch,91,1
+WNF-035,,Fold and package,work_end,1222.6366789612746,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-035,,Order,production_complete,1222.6366789612746,19.04947828134087,True,2,control,0,current_batch,91,1
+WNF-035,,Stage for collection,queue_enter,1222.6366789612746,19.04947828134087,True,2,employee,3,current_batch,91,1
+WNF-035,,Notification release control,queue_enter,1222.6366789612746,19.04947828134087,True,2,batch_gate,0,current_batch,91,1
+WNF-036,,Fold and package,setup_start,1222.6366789612746,18.560521431419538,True,2,employee,3,current_batch,91,1
+WNF-036,,Fold and package,work_start,1223.1366789612746,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-034,,Fold and package,work_end,1236.5752698893225,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-034,,Order,production_complete,1236.5752698893225,36.69192079232264,True,2,control,0,current_batch,91,1
+WNF-034,,Stage for collection,queue_enter,1236.5752698893225,36.69192079232264,True,2,employee,2,current_batch,91,1
+WNF-034,,Notification release control,queue_enter,1236.5752698893225,36.69192079232264,True,2,batch_gate,0,current_batch,91,1
+WNF-037,L1,Wash,setup_start,1236.5752698893225,13.057941978041093,False,1,washer,0,current_batch,91,1
+WNF-037,L1,Wash,work_start,1238.1221903943235,13.057941978041093,False,1,washer,0,current_batch,91,1
+WNF-038,L1,Wash,setup_start,1238.1221903943235,10.334709537910664,False,1,washer,0,current_batch,91,1
+WNF-038,L1,Wash,work_start,1239.7433900710262,10.334709537910664,False,1,washer,0,current_batch,91,1
+WNF-039,L1,Wash,setup_start,1239.7433900710262,19.61126746687039,True,2,washer,0,current_batch,91,1
+WNF-036,,Fold and package,work_end,1240.6576309818672,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-036,,Order,production_complete,1240.6576309818672,18.560521431419538,True,2,control,0,current_batch,91,1
+WNF-036,,Stage for collection,queue_enter,1240.6576309818672,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-036,,Notification release control,queue_enter,1240.6576309818672,18.560521431419538,True,2,batch_gate,0,current_batch,91,1
+WNF-039,L1,Wash,work_start,1241.0025525329613,19.61126746687039,True,2,washer,0,current_batch,91,1
+WNF-039,L2,Wash,setup_start,1241.0025525329613,19.61126746687039,True,2,washer,0,current_batch,91,1
+WNF-039,L2,Wash,work_start,1242.2617149948965,19.61126746687039,True,2,washer,0,current_batch,91,1
+WNF-037,L1,Wash,work_end,1266.583869037297,13.057941978041093,False,1,washer,0,current_batch,91,1
+WNF-037,L1,Dry,queue_enter,1266.583869037297,13.057941978041093,False,1,dryer,0,current_batch,91,1
+WNF-037,L1,Dry,setup_start,1266.583869037297,13.057941978041093,False,1,dryer,0,current_batch,91,1
+WNF-037,L1,Dry,work_start,1267.2338690372972,13.057941978041093,False,1,dryer,0,current_batch,91,1
+WNF-035,,Notification release control,release,1267.6366789612746,19.04947828134087,True,2,batch_gate,0,current_batch,91,1
+WNF-034,,Notification release control,release,1267.6366789612746,36.69192079232264,True,2,batch_gate,0,current_batch,91,1
+WNF-036,,Notification release control,release,1267.6366789612746,18.560521431419538,True,2,batch_gate,0,current_batch,91,1
+WNF-035,,Stage for collection,setup_start,1267.6366789612746,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-035,,Stage for collection,work_start,1267.6366789612746,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-034,,Stage for collection,setup_start,1267.6366789612746,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-034,,Stage for collection,work_start,1267.6366789612746,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-038,L1,Wash,work_end,1268.6607066287377,10.334709537910664,False,1,washer,0,current_batch,91,1
+WNF-038,L1,Dry,queue_enter,1268.6607066287377,10.334709537910664,False,1,dryer,0,current_batch,91,1
+WNF-034,,Stage for collection,work_end,1270.6367487904024,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-034,,Send readiness notification,queue_enter,1270.6367487904024,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-034,,Send readiness notification,setup_start,1270.6367487904024,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-034,,Send readiness notification,work_start,1270.6367487904024,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-035,,Stage for collection,work_end,1270.7214060266022,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-035,,Send readiness notification,queue_enter,1270.7214060266022,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-035,,Send readiness notification,setup_start,1270.7214060266022,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-035,,Send readiness notification,work_start,1270.7214060266022,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-039,L1,Wash,work_end,1271.5480586318388,19.61126746687039,True,2,washer,0,current_batch,91,1
+WNF-034,,Send readiness notification,work_end,1271.6367720667783,36.69192079232264,True,2,employee,0,current_batch,91,1
+WNF-034,,Order,ready_and_notified,1271.6367720667783,36.69192079232264,True,2,customer,0,current_batch,91,1
+WNF-036,,Stage for collection,setup_start,1271.6367720667783,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-036,,Stage for collection,work_start,1271.6367720667783,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-035,,Send readiness notification,work_end,1271.7496483817115,19.04947828134087,True,2,employee,0,current_batch,91,1
+WNF-035,,Order,ready_and_notified,1271.7496483817115,19.04947828134087,True,2,customer,0,current_batch,91,1
+WNF-038,L1,Dry,setup_start,1271.7496483817115,10.334709537910664,False,1,dryer,0,current_batch,91,1
+WNF-038,L1,Dry,work_start,1272.3996483817116,10.334709537910664,False,1,dryer,0,current_batch,91,1
+WNF-039,L2,Wash,work_end,1272.807221093774,19.61126746687039,True,2,washer,0,current_batch,91,1
+WNF-039,L1,Dry,queue_enter,1272.807221093774,19.61126746687039,True,2,dryer,0,current_batch,91,1
+WNF-039,L2,Dry,queue_enter,1272.807221093774,19.61126746687039,True,2,dryer,0,current_batch,91,1
+WNF-039,L1,Dry,setup_start,1272.807221093774,19.61126746687039,True,2,dryer,0,current_batch,91,1
+WNF-039,L1,Dry,work_start,1273.457221093774,19.61126746687039,True,2,dryer,0,current_batch,91,1
+WNF-039,L2,Dry,setup_start,1273.457221093774,19.61126746687039,True,2,dryer,0,current_batch,91,1
+WNF-039,L2,Dry,work_start,1274.1072210937741,19.61126746687039,True,2,dryer,0,current_batch,91,1
+WNF-036,,Stage for collection,work_end,1274.5909779961978,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-036,,Send readiness notification,queue_enter,1274.5909779961978,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-036,,Send readiness notification,setup_start,1274.5909779961978,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-036,,Send readiness notification,work_start,1274.5909779961978,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-036,,Send readiness notification,work_end,1275.5757133060042,18.560521431419538,True,2,employee,0,current_batch,91,1
+WNF-036,,Order,ready_and_notified,1275.5757133060042,18.560521431419538,True,2,customer,0,current_batch,91,1
+WNF-038,L1,Dry,work_end,1314.5537962499307,10.334709537910664,False,1,dryer,0,current_batch,91,1
+WNF-038,,Fold and package,queue_enter,1314.5537962499307,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,,Fold and package,setup_start,1314.5537962499307,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,,Fold and package,work_start,1315.0537962499307,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-037,L1,Dry,work_end,1315.2454353919024,13.057941978041093,False,1,dryer,0,current_batch,91,1
+WNF-037,,Fold and package,queue_enter,1315.2454353919024,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Fold and package,setup_start,1315.2454353919024,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Fold and package,work_start,1315.7454353919024,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-039,L1,Dry,work_end,1319.3343562334712,19.61126746687039,True,2,dryer,0,current_batch,91,1
+WNF-039,L2,Dry,work_end,1319.9843562334713,19.61126746687039,True,2,dryer,0,current_batch,91,1
+WNF-039,,Fold and package,queue_enter,1319.9843562334713,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-038,,Fold and package,work_end,1325.754297302886,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,,Order,production_complete,1325.754297302886,10.334709537910664,False,1,control,0,current_batch,91,1
+WNF-038,,Stage for collection,queue_enter,1325.754297302886,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,,Notification release control,queue_enter,1325.754297302886,10.334709537910664,False,1,batch_gate,0,current_batch,91,1
+WNF-039,,Fold and package,setup_start,1325.754297302886,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Fold and package,work_start,1326.254297302886,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-037,,Fold and package,work_end,1331.3049038114302,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Order,production_complete,1331.3049038114302,13.057941978041093,False,1,control,0,current_batch,91,1
+WNF-037,,Stage for collection,queue_enter,1331.3049038114302,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Notification release control,queue_enter,1331.3049038114302,13.057941978041093,False,1,batch_gate,0,current_batch,91,1
+WNF-039,,Fold and package,work_end,1340.3736680815732,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Order,production_complete,1340.3736680815732,19.61126746687039,True,2,control,0,current_batch,91,1
+WNF-039,,Stage for collection,queue_enter,1340.3736680815732,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Notification release control,queue_enter,1340.3736680815732,19.61126746687039,True,2,batch_gate,0,current_batch,91,1
+WNF-038,,Notification release control,release,1370.754297302886,10.334709537910664,False,1,batch_gate,0,current_batch,91,1
+WNF-037,,Notification release control,release,1370.754297302886,13.057941978041093,False,1,batch_gate,0,current_batch,91,1
+WNF-039,,Notification release control,release,1370.754297302886,19.61126746687039,True,2,batch_gate,0,current_batch,91,1
+WNF-038,,Stage for collection,setup_start,1370.754297302886,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,,Stage for collection,work_start,1370.754297302886,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-037,,Stage for collection,setup_start,1370.754297302886,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Stage for collection,work_start,1370.754297302886,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Stage for collection,work_end,1373.4238743027765,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Send readiness notification,queue_enter,1373.4238743027765,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Send readiness notification,setup_start,1373.4238743027765,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Send readiness notification,work_start,1373.4238743027765,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-038,,Stage for collection,work_end,1373.900928292674,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,,Send readiness notification,queue_enter,1373.900928292674,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,,Send readiness notification,setup_start,1373.900928292674,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,,Send readiness notification,work_start,1373.900928292674,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-037,,Send readiness notification,work_end,1374.31373330274,13.057941978041093,False,1,employee,0,current_batch,91,1
+WNF-037,,Order,ready_and_notified,1374.31373330274,13.057941978041093,False,1,customer,0,current_batch,91,1
+WNF-039,,Stage for collection,setup_start,1374.31373330274,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Stage for collection,work_start,1374.31373330274,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-038,,Send readiness notification,work_end,1374.94980528927,10.334709537910664,False,1,employee,0,current_batch,91,1
+WNF-038,,Order,ready_and_notified,1374.94980528927,10.334709537910664,False,1,customer,0,current_batch,91,1
+WNF-039,,Stage for collection,work_end,1376.8098227001476,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Send readiness notification,queue_enter,1376.8098227001476,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Send readiness notification,setup_start,1376.8098227001476,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Send readiness notification,work_start,1376.8098227001476,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Send readiness notification,work_end,1377.6418524992835,19.61126746687039,True,2,employee,0,current_batch,91,1
+WNF-039,,Order,ready_and_notified,1377.6418524992835,19.61126746687039,True,2,customer,0,current_batch,91,1

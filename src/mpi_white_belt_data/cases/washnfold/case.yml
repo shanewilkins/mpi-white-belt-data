@@ -1,0 +1,20 @@
+schema_version: 1
+id: washnfold
+title: Wash n' Fold
+kind: simulation
+sources:
+- README.md
+- __init__.py
+- config/baseline.yml
+- data_dictionary.md
+- model/__init__.py
+- model/simulation.py
+- provenance.md
+- scenario.md
+- data_notes.md
+chapters: []
+dataset:
+  version: 1.0.0
+  manifest_sha256: 7a66838e43f2a847f6df19f3e8e11f28d32a12883b380d44827a2be84e1bace8
+entry_points: {}
+aliases: {}

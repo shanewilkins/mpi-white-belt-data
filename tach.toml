@@ -1,0 +1,25 @@
+source_roots = ["src"]
+root_module = "forbid"
+exact = true
+ignore_type_checking_imports = false
+forbid_circular_dependencies = true
+
+[[modules]]
+path = "mpi_white_belt_data"
+depends_on = []
+
+[[modules]]
+path = "mpi_white_belt_data.catalog"
+depends_on = []
+
+[[modules]]
+path = "mpi_white_belt_data.cases"
+depends_on = []
+
+[[modules]]
+path = "mpi_white_belt_data.generation"
+depends_on = ["mpi_white_belt_data.catalog", "mpi_white_belt_data.cases"]
+
+[[modules]]
+path = "mpi_white_belt_data.cli"
+depends_on = ["mpi_white_belt_data.catalog", "mpi_white_belt_data.generation"]

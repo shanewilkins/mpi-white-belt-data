@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "case_id": "washnfold",
+  "version": "1.0.0",
+  "data_schema": "washnfold-preserved-v1",
+  "observation_window": "100 matched replications and 52 matched calendar Fridays",
+  "provenance": {
+    "baseline_source_commit": "9f17da13b6fcc9d3de576d72d59786a213bc534c",
+    "baseline_lockfile_sha256": "089fd21d9855fb80b17263ffe61e28358d65bbdde97cd3daa3952db8899afcf8",
+    "baseline_receipt": "docs/audits/case-refactor-baseline-2026-11-03/README.md",
+    "classification": "simulation",
+    "generation": {
+      "base_seed": 20260830,
+      "calendar_year_seed": 20270000,
+      "replications": 100,
+      "calendar_weeks": 52,
+      "parameters": {
+        "operating_minutes": 690.0,
+        "arrival_window_minutes": 240.0,
+        "mean_interarrival_minutes": 6.4,
+        "policy_cutoff_minute": 120.0,
+        "promised_ready_minute": 600.0,
+        "employee_capacity": 2,
+        "washer_capacity": 6,
+        "dryer_capacity": 6,
+        "folder_capacity": 2,
+        "washer_nominal_capacity_lb": 30.0,
+        "washer_planned_load_lb": 24.0,
+        "requires_separate_wash_probability": 0.62,
+        "batch_order_threshold": 3,
+        "batch_max_wait_minutes": 60.0,
+        "notification_threshold": 4,
+        "notification_max_wait_minutes": 45.0,
+        "pull_wip_limit": 12,
+        "duration_cv": 0.14,
+        "rework_probability": 0.06,
+        "current_wash_setup_low": 1.0,
+        "current_wash_setup_high": 2.0,
+        "future_wash_setup_low": 0.25,
+        "future_wash_setup_high": 0.55,
+        "dry_transfer_minutes_per_load": 0.65,
+        "fold_packaging_setup_minutes": 0.5,
+        "staging_share_of_final_service": 0.75
+      },
+      "scenarios": [
+        {
+          "name": "current_batch",
+          "release_policy": "serial_batch",
+          "notification_policy": "batch",
+          "setup_policy": "shared_jug"
+        },
+        {
+          "name": "pull_only",
+          "release_policy": "pull",
+          "notification_policy": "batch",
+          "setup_policy": "shared_jug"
+        },
+        {
+          "name": "pull_immediate_notify",
+          "release_policy": "pull",
+          "notification_policy": "immediate",
+          "setup_policy": "shared_jug"
+        },
+        {
+          "name": "future_pull_5s",
+          "release_policy": "pull",
+          "notification_policy": "immediate",
+          "setup_policy": "point_of_use"
+        }
+      ]
+    },
+    "runtime_versions": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.0",
+      "polars": "2.1.0",
+      "simpy": "4.1.2",
+      "marimo": "0.25.2",
+      "scipy": "1.18.1",
+      "mpi-theme": "0.1.5",
+      "flo-lang": "0.5.0",
+      "lss4py": "0.2.0"
+    }
+  },
+  "files": [
+    {
+      "path": "washnfold_representative_current_lifecycle_log.csv",
+      "sha256": "51e1e8e2a22bf7af68847ed4f682d6c35723d5fbdc643243ab5c0400a76cf7bd",
+      "bytes": 177693,
+      "columns": [
+        "case_id",
+        "load_id",
+        "activity",
+        "lifecycle",
+        "timestamp_minute",
+        "quantity_lb",
+        "requires_separate_wash",
+        "load_count",
+        "resource",
+        "queue_length",
+        "scenario",
+        "simulation_run",
+        "occurrence"
+      ],
+      "rows": 1632
+    },
+    {
+      "path": "washnfold_event_log.csv",
+      "sha256": "3efcd0b299b96af4d860374a4ad885d44b77b6edb65a853ec07de6d3f9d7af20",
+      "bytes": 32337,
+      "columns": [
+        "Order ID",
+        "Load ID",
+        "Activity Name",
+        "Pass",
+        "Role / Resource",
+        "Order Weight (lb)",
+        "Requires separate wash Y/N",
+        "Compatible Loads",
+        "Queue Entry (elapsed min)",
+        "Setup Start (elapsed min)",
+        "Work Start (elapsed min)",
+        "Work End (elapsed min)",
+        "P/T (min)",
+        "W/T (min)",
+        "S/T (min)",
+        "Rework Y/N",
+        "Notes"
+      ],
+      "rows": 330
+    },
+    {
+      "path": "washnfold_learner_order_summary.csv",
+      "sha256": "ae30c7992aafa60304d1fd7bbb59c1d86de02a5b8fa15e27a74d34d8dce6fa86",
+      "bytes": 2485,
+      "columns": [
+        "Order ID",
+        "Arrival (elapsed min)",
+        "Ready and notified (elapsed min)",
+        "Operating L/T (min)",
+        "Total P/T (min)",
+        "Total W/T (min)",
+        "Total S/T (min)",
+        "VA time (min)",
+        "Activity records",
+        "Correction occurrences",
+        "Compatible Loads",
+        "Promise eligible Y/N",
+        "Promise missed Y/N/NA"
+      ],
+      "rows": 39
+    },
+    {
+      "path": "washnfold_representative_activity_summary.csv",
+      "sha256": "0f84c17857c9dda3a9fdce6092fcad882f65688f8f22dde1f2b797251f15df79",
+      "bytes": 874,
+      "columns": [
+        "Activity Name",
+        "Activity Records",
+        "P/T Sum",
+        "P/T Minimum",
+        "P/T Median",
+        "P/T Mean",
+        "P/T Maximum",
+        "W/T Sum",
+        "W/T Minimum",
+        "W/T Median",
+        "W/T Mean",
+        "W/T Maximum",
+        "S/T Sum",
+        "S/T Minimum",
+        "S/T Median",
+        "S/T Mean",
+        "S/T Maximum"
+      ],
+      "rows": 8
+    },
+    {
+      "path": "washnfold_representative_order_metrics.csv",
+      "sha256": "dee8a0f023f88cb4716bbfe07df2c4df2ac7177db2fa806f61d771bd89f030df",
+      "bytes": 10225,
+      "columns": [
+        "scenario",
+        "simulation_run",
+        "case_id",
+        "arrival",
+        "production_complete",
+        "production_release",
+        "ready_and_notified",
+        "processing_minutes",
+        "wait_minutes",
+        "setup_minutes",
+        "rework_occurrences",
+        "quantity_lb",
+        "requires_separate_wash",
+        "load_count",
+        "control_wait",
+        "ready_operating_lead_time",
+        "production_operating_lead_time",
+        "policy_eligible",
+        "policy_violation",
+        "ready_by_close"
+      ],
+      "rows": 39
+    },
+    {
+      "path": "washnfold_replication_metrics.csv",
+      "sha256": "7f78f1f558c9a11369c7e9a60d26d27768f93d2a1bb82910455928f8bbc2b857",
+      "bytes": 154416,
+      "columns": [
+        "scenario",
+        "simulation_run",
+        "seed",
+        "events_recorded",
+        "simulation_minutes",
+        "orders_arrived",
+        "orders_policy_eligible",
+        "orders_ready_by_close",
+        "backlog_at_close",
+        "throughput_by_close_per_hour",
+        "policy_violations",
+        "policy_violation_rate",
+        "mean_ready_operating_lead_time",
+        "mean_production_operating_lead_time",
+        "median_ready_operating_lead_time",
+        "p90_ready_operating_lead_time",
+        "mean_wait_minutes",
+        "mean_control_wait",
+        "mean_processing_minutes",
+        "mean_setup_minutes",
+        "average_open_order_wip",
+        "average_released_wip",
+        "full_run_horizon_minutes",
+        "full_run_throughput_per_hour",
+        "full_run_average_open_order_wip",
+        "little_law_open_throughput_per_hour",
+        "full_run_average_released_wip",
+        "little_law_released_throughput_per_hour"
+      ],
+      "rows": 400
+    },
+    {
+      "path": "washnfold_replication_summary.csv",
+      "sha256": "1ea21a221280b52355b3b298df5ec249c2f107c9b0761f91b9dc4756d2674150",
+      "bytes": 9343,
+      "columns": [
+        "scenario",
+        "metric",
+        "mean",
+        "ci95_low",
+        "ci95_high"
+      ],
+      "rows": 100
+    },
+    {
+      "path": "washnfold_paired_scenario_comparison.csv",
+      "sha256": "0e6718b2ce522379527903799ef4258528c7012a5d183a5fa2b4ceb165d87b32",
+      "bytes": 4655,
+      "columns": [
+        "comparison",
+        "metric",
+        "current_mean",
+        "scenario_mean",
+        "mean_difference",
+        "mean_percent_change",
+        "replications_lower_pct",
+        "replications_higher_pct"
+      ],
+      "rows": 33
+    },
+    {
+      "path": "washnfold_capacity_summary.csv",
+      "sha256": "c36f2ac9eab690d92494ce71e798a523b1a136d8b251147e91945cff48d50010",
+      "bytes": 752,
+      "columns": [
+        "scenario",
+        "mean_orders_per_day",
+        "mean_demand_orders_per_operating_hour",
+        "employee_capacity_orders_per_hour",
+        "washer_capacity_orders_per_hour",
+        "dryer_capacity_orders_per_hour",
+        "folding_capacity_orders_per_hour",
+        "bottleneck_capacity_orders_per_hour"
+      ],
+      "rows": 4
+    },
+    {
+      "path": "washnfold_simulation_parameters.csv",
+      "sha256": "1956998a75f0bc3cad0e7931c3d967852012da0bebe3dfa2d553003fac7cf05f",
+      "bytes": 726,
+      "columns": [
+        "parameter",
+        "value"
+      ],
+      "rows": 26
+    },
+    {
+      "path": "washnfold_representative_run.csv",
+      "sha256": "58f266eb44a2fc984e5b5cf5363c56bc15870d4d66b6b901a6ddef5b72c99a4f",
+      "bytes": 67,
+      "columns": [
+        "simulation_run",
+        "selection_rule"
+      ],
+      "rows": 1
+    },
+    {
+      "path": "washnfold_calendar_year_metrics.csv",
+      "sha256": "2c71ed924c1953c02b5424f0b6df90a5295851f94b1eff95d8b8f54dc32596e6",
+      "bytes": 84791,
+      "columns": [
+        "scenario",
+        "simulation_run",
+        "seed",
+        "events_recorded",
+        "simulation_minutes",
+        "calendar_week",
+        "seasonal_demand_factor",
+        "orders_arrived",
+        "orders_policy_eligible",
+        "orders_ready_by_close",
+        "backlog_at_close",
+        "throughput_by_close_per_hour",
+        "policy_violations",
+        "policy_violation_rate",
+        "mean_ready_operating_lead_time",
+        "mean_production_operating_lead_time",
+        "median_ready_operating_lead_time",
+        "p90_ready_operating_lead_time",
+        "mean_wait_minutes",
+        "mean_control_wait",
+        "mean_processing_minutes",
+        "mean_setup_minutes",
+        "average_open_order_wip",
+        "average_released_wip",
+        "full_run_horizon_minutes",
+        "full_run_throughput_per_hour",
+        "full_run_average_open_order_wip",
+        "little_law_open_throughput_per_hour",
+        "full_run_average_released_wip",
+        "little_law_released_throughput_per_hour"
+      ],
+      "rows": 208
+    }
+  ]
+}

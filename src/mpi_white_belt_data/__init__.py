@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from mpi-white-belt-data!")
+"""White Belt course materials; importing this package performs no acquisition."""

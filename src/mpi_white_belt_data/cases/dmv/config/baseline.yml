@@ -1,0 +1,23 @@
+days: 10000
+before_seed: 20260921
+after_seed: 20260922
+before:
+  name: Before
+  customers: 50
+  operating_minutes: 480
+  mean_service_minutes: 8.0
+  service_cv: 0.5
+  arrival_pattern: poisson
+  appointment_arrival_cv: 0.5
+  closure:
+  - 240
+  - 300
+after:
+  name: After
+  customers: 50
+  operating_minutes: 480
+  mean_service_minutes: 7.5
+  service_cv: 0.5
+  arrival_pattern: appointments
+  appointment_arrival_cv: 0.5
+  closure: null
