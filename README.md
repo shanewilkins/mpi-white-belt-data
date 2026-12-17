@@ -43,3 +43,42 @@ Personal experiments belong under ignored `work/<case>/`, never over maintained 
 Keep a separate backup: ignored work is not backed up by Git.
 For an upgrade, use a fresh checkout beside the previous one and transfer personal work deliberately.
 A full interactive learner workflow and automated personal-work export are not part of this White Belt pilot.
+
+## Validation responsibilities
+
+The base package uses Pydantic models for case metadata, the selected dataset manifest/provenance, and generator configuration.
+`case_contract`, `manifest_contract`, and `generation_config` return typed objects.
+The older dictionary APIs remain compatibility projections and preserve the existing serialized field structure.
+Reading and validating metadata never rewrites the pinned manifest or case evidence.
+Strict validation rejects unknown fields, ambiguous YAML keys, unsafe paths, malformed hashes, unsupported configuration, and incomplete provenance.
+
+The generic `case-v1.json` and `dataset-v1.json` files remain frozen exchange contracts for existing book consumers.
+White Belt's stricter authoring profiles are defined once in `contracts.py`; the `white-belt-*.json` and configuration schemas are generated outputs.
+The generated schemas represent structural/scalar constraints; named runtime validators also enforce relationships such as closure bounds and unique file paths.
+They do not redefine the generic v1 protocol for other cases.
+
+To regenerate or verify the generated schemas:
+
+```bash
+uv run --locked python -m mpi_white_belt_data.contracts
+uv run --locked python -m mpi_white_belt_data.contracts --check
+```
+
+Ordinary `check` operations verify metadata, hashes, file inventory, columns, and row counts without importing Pandera, Polars, or simulation dependencies.
+A checksum confirms an adopted artifact's identity; accepting a new release also requires semantic table validation.
+
+```bash
+uv sync --locked --extra validation --no-dev
+uv run --locked --extra validation --no-dev mpi-white-belt-data validate washnfold
+```
+
+The validation extra supplies Pandera with its Polars backend.
+It checks the primary event log and order summary for exact columns, types, permitted missingness, numeric bounds, identifiers, and categories.
+Named domain checks reconcile chronology, displayed durations, promise outcomes, order membership/counts, parallel machine-load spans, and value-added time.
+Empty Load IDs on non-machine records and empty Notes are legitimate; `NA` is a real promise-status category.
+Validation does not fill, drop, coerce, or silently clean evidence.
+The generation extra includes table-validation dependencies and validates the exported tables before exposing a completed experiment directory.
+Existing simulation dataclasses and numerical algorithms are unchanged.
+
+CI runs schema freshness checks, full validation of the selected release, invalid-input tests, and all existing model tests.
+The schema freshness check also runs in pre-commit.

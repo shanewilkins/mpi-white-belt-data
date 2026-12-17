@@ -1,0 +1,406 @@
+{
+  "$defs": {
+    "DatasetFile": {
+      "additionalProperties": false,
+      "dependentRequired": {
+        "columns": [
+          "rows"
+        ],
+        "rows": [
+          "columns"
+        ]
+      },
+      "properties": {
+        "bytes": {
+          "minimum": 0,
+          "title": "Bytes",
+          "type": "integer"
+        },
+        "columns": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Columns",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "rows": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Rows",
+          "type": "integer"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "bytes"
+      ],
+      "title": "DatasetFile",
+      "type": "object"
+    },
+    "PreservedProvenance": {
+      "additionalProperties": false,
+      "properties": {
+        "baseline_lockfile_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Baseline Lockfile Sha256",
+          "type": "string"
+        },
+        "baseline_receipt": {
+          "title": "Baseline Receipt",
+          "type": "string"
+        },
+        "baseline_source_commit": {
+          "pattern": "^[a-f0-9]{40}$",
+          "title": "Baseline Source Commit",
+          "type": "string"
+        },
+        "classification": {
+          "const": "simulation",
+          "title": "Classification",
+          "type": "string"
+        },
+        "generation": {
+          "$ref": "#/$defs/WashConfig"
+        },
+        "runtime_versions": {
+          "additionalProperties": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minProperties": 1,
+          "title": "Runtime Versions",
+          "type": "object"
+        }
+      },
+      "required": [
+        "baseline_source_commit",
+        "baseline_lockfile_sha256",
+        "baseline_receipt",
+        "classification",
+        "generation",
+        "runtime_versions"
+      ],
+      "title": "PreservedProvenance",
+      "type": "object"
+    },
+    "WashConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "base_seed": {
+          "minimum": 0,
+          "title": "Base Seed",
+          "type": "integer"
+        },
+        "calendar_weeks": {
+          "maximum": 52,
+          "minimum": 52,
+          "title": "Calendar Weeks",
+          "type": "integer"
+        },
+        "calendar_year_seed": {
+          "minimum": 0,
+          "title": "Calendar Year Seed",
+          "type": "integer"
+        },
+        "parameters": {
+          "$ref": "#/$defs/WashParameters"
+        },
+        "replications": {
+          "exclusiveMinimum": 0,
+          "title": "Replications",
+          "type": "integer"
+        },
+        "scenarios": {
+          "items": {
+            "$ref": "#/$defs/WashScenario"
+          },
+          "minItems": 1,
+          "title": "Scenarios",
+          "type": "array"
+        }
+      },
+      "required": [
+        "base_seed",
+        "calendar_year_seed",
+        "replications",
+        "calendar_weeks",
+        "parameters",
+        "scenarios"
+      ],
+      "title": "WashConfig",
+      "type": "object"
+    },
+    "WashParameters": {
+      "additionalProperties": false,
+      "properties": {
+        "arrival_window_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Arrival Window Minutes",
+          "type": "number"
+        },
+        "batch_max_wait_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Batch Max Wait Minutes",
+          "type": "number"
+        },
+        "batch_order_threshold": {
+          "exclusiveMinimum": 0,
+          "title": "Batch Order Threshold",
+          "type": "integer"
+        },
+        "current_wash_setup_high": {
+          "minimum": 0,
+          "title": "Current Wash Setup High",
+          "type": "number"
+        },
+        "current_wash_setup_low": {
+          "minimum": 0,
+          "title": "Current Wash Setup Low",
+          "type": "number"
+        },
+        "dry_transfer_minutes_per_load": {
+          "minimum": 0,
+          "title": "Dry Transfer Minutes Per Load",
+          "type": "number"
+        },
+        "dryer_capacity": {
+          "exclusiveMinimum": 0,
+          "title": "Dryer Capacity",
+          "type": "integer"
+        },
+        "duration_cv": {
+          "minimum": 0,
+          "title": "Duration Cv",
+          "type": "number"
+        },
+        "employee_capacity": {
+          "exclusiveMinimum": 0,
+          "title": "Employee Capacity",
+          "type": "integer"
+        },
+        "fold_packaging_setup_minutes": {
+          "minimum": 0,
+          "title": "Fold Packaging Setup Minutes",
+          "type": "number"
+        },
+        "folder_capacity": {
+          "exclusiveMinimum": 0,
+          "title": "Folder Capacity",
+          "type": "integer"
+        },
+        "future_wash_setup_high": {
+          "minimum": 0,
+          "title": "Future Wash Setup High",
+          "type": "number"
+        },
+        "future_wash_setup_low": {
+          "minimum": 0,
+          "title": "Future Wash Setup Low",
+          "type": "number"
+        },
+        "mean_interarrival_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Mean Interarrival Minutes",
+          "type": "number"
+        },
+        "notification_max_wait_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Notification Max Wait Minutes",
+          "type": "number"
+        },
+        "notification_threshold": {
+          "exclusiveMinimum": 0,
+          "title": "Notification Threshold",
+          "type": "integer"
+        },
+        "operating_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Operating Minutes",
+          "type": "number"
+        },
+        "policy_cutoff_minute": {
+          "minimum": 0,
+          "title": "Policy Cutoff Minute",
+          "type": "number"
+        },
+        "promised_ready_minute": {
+          "exclusiveMinimum": 0,
+          "title": "Promised Ready Minute",
+          "type": "number"
+        },
+        "pull_wip_limit": {
+          "exclusiveMinimum": 0,
+          "title": "Pull Wip Limit",
+          "type": "integer"
+        },
+        "requires_separate_wash_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Requires Separate Wash Probability",
+          "type": "number"
+        },
+        "rework_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Rework Probability",
+          "type": "number"
+        },
+        "staging_share_of_final_service": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Staging Share Of Final Service",
+          "type": "number"
+        },
+        "washer_capacity": {
+          "exclusiveMinimum": 0,
+          "title": "Washer Capacity",
+          "type": "integer"
+        },
+        "washer_nominal_capacity_lb": {
+          "exclusiveMinimum": 0,
+          "title": "Washer Nominal Capacity Lb",
+          "type": "number"
+        },
+        "washer_planned_load_lb": {
+          "exclusiveMinimum": 0,
+          "title": "Washer Planned Load Lb",
+          "type": "number"
+        }
+      },
+      "required": [
+        "operating_minutes",
+        "arrival_window_minutes",
+        "mean_interarrival_minutes",
+        "policy_cutoff_minute",
+        "promised_ready_minute",
+        "employee_capacity",
+        "washer_capacity",
+        "dryer_capacity",
+        "folder_capacity",
+        "washer_nominal_capacity_lb",
+        "washer_planned_load_lb",
+        "requires_separate_wash_probability",
+        "batch_order_threshold",
+        "batch_max_wait_minutes",
+        "notification_threshold",
+        "notification_max_wait_minutes",
+        "pull_wip_limit",
+        "duration_cv",
+        "rework_probability",
+        "current_wash_setup_low",
+        "current_wash_setup_high",
+        "future_wash_setup_low",
+        "future_wash_setup_high",
+        "dry_transfer_minutes_per_load",
+        "fold_packaging_setup_minutes",
+        "staging_share_of_final_service"
+      ],
+      "title": "WashParameters",
+      "type": "object"
+    },
+    "WashScenario": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "notification_policy": {
+          "enum": [
+            "batch",
+            "immediate"
+          ],
+          "title": "Notification Policy",
+          "type": "string"
+        },
+        "release_policy": {
+          "enum": [
+            "serial_batch",
+            "pull"
+          ],
+          "title": "Release Policy",
+          "type": "string"
+        },
+        "setup_policy": {
+          "enum": [
+            "shared_jug",
+            "point_of_use"
+          ],
+          "title": "Setup Policy",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "release_policy",
+        "notification_policy",
+        "setup_policy"
+      ],
+      "title": "WashScenario",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "case_id": {
+      "const": "washnfold",
+      "title": "Case Id",
+      "type": "string"
+    },
+    "data_schema": {
+      "const": "washnfold-preserved-v1",
+      "title": "Data Schema",
+      "type": "string"
+    },
+    "files": {
+      "items": {
+        "$ref": "#/$defs/DatasetFile"
+      },
+      "minItems": 1,
+      "title": "Files",
+      "type": "array"
+    },
+    "observation_window": {
+      "minLength": 1,
+      "title": "Observation Window",
+      "type": "string"
+    },
+    "provenance": {
+      "$ref": "#/$defs/PreservedProvenance"
+    },
+    "schema_version": {
+      "maximum": 1,
+      "minimum": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "version": {
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]*$",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "case_id",
+    "version",
+    "data_schema",
+    "observation_window",
+    "provenance",
+    "files"
+  ],
+  "title": "DatasetManifest",
+  "type": "object"
+}

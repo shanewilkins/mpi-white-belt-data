@@ -10,7 +10,7 @@ depends_on = []
 
 [[modules]]
 path = "mpi_white_belt_data.catalog"
-depends_on = []
+depends_on = ["mpi_white_belt_data.contracts"]
 
 [[modules]]
 path = "mpi_white_belt_data.cases"
@@ -18,8 +18,16 @@ depends_on = []
 
 [[modules]]
 path = "mpi_white_belt_data.generation"
-depends_on = ["mpi_white_belt_data.catalog", "mpi_white_belt_data.cases"]
+depends_on = ["mpi_white_belt_data.catalog", "mpi_white_belt_data.cases", "mpi_white_belt_data.contracts", "mpi_white_belt_data.table_validation"]
 
 [[modules]]
 path = "mpi_white_belt_data.cli"
-depends_on = ["mpi_white_belt_data.catalog", "mpi_white_belt_data.generation"]
+depends_on = ["mpi_white_belt_data.catalog", "mpi_white_belt_data.generation", "mpi_white_belt_data.table_validation"]
+
+[[modules]]
+path = "mpi_white_belt_data.contracts"
+depends_on = []
+
+[[modules]]
+path = "mpi_white_belt_data.table_validation"
+depends_on = ["mpi_white_belt_data.catalog", "mpi_white_belt_data.contracts"]

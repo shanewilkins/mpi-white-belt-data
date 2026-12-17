@@ -1,0 +1,23 @@
+{
+  "package_version": "0.1.0.dev3",
+  "status": "local contract-hardening candidate; not a published release",
+  "predecessor_package": "0.1.0.dev2",
+  "dataset": {
+    "case_id": "washnfold",
+    "version": "1.0.0",
+    "manifest_sha256": "7a66838e43f2a847f6df19f3e8e11f28d32a12883b380d44827a2be84e1bace8",
+    "treatment": "adopted bytes unchanged"
+  },
+  "compatibility": {
+    "generic_exchange_schemas": "case-v1.json and dataset-v1.json unchanged",
+    "dictionary_apis": "preserved through exclude_unset projections",
+    "simulation_sources_and_configurations": "unchanged"
+  },
+  "validation": {
+    "base": "Pydantic authoring profiles, safe parsing, identity and integrity checks",
+    "optional_validation_extra": "Pandera/Polars primary-table schemas and named domain reconciliation",
+    "generation": "validate configuration before work; validate primary tables before atomic output promotion",
+    "schema_exports": "generated from Pydantic; freshness enforced by CI and pre-commit"
+  },
+  "scope_limit": "Primary event log and order summary semantics; other selected CSVs retain identity/header/row-count checks. No Yellow Belt migration."
+}

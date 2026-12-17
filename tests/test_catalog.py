@@ -20,7 +20,7 @@ def test_catalog_import_does_not_import_generation_dependencies():
         [
             sys.executable,
             "-c",
-            "import sys; import mpi_white_belt_data.catalog; assert not {'numpy', 'pandas', 'simpy', 'marimo'} & sys.modules.keys()",
+            "import sys; import mpi_white_belt_data.catalog; assert not {'numpy', 'pandas', 'simpy', 'marimo', 'pandera', 'polars'} & sys.modules.keys()",
         ],
         capture_output=True,
         text=True,

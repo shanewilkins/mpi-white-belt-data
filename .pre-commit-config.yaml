@@ -22,3 +22,10 @@ repos:
         language: system
         pass_filenames: false
         always_run: true
+
+      - id: contract-schemas
+        name: generated contract schemas
+        entry: uv run --locked python -m mpi_white_belt_data.contracts --check
+        language: system
+        pass_filenames: false
+        always_run: true

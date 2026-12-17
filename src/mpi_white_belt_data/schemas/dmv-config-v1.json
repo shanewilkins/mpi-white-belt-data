@@ -1,0 +1,108 @@
+{
+  "$defs": {
+    "DMVScenario": {
+      "additionalProperties": false,
+      "properties": {
+        "appointment_arrival_cv": {
+          "default": 0.5,
+          "exclusiveMinimum": 0,
+          "title": "Appointment Arrival Cv",
+          "type": "number"
+        },
+        "arrival_pattern": {
+          "enum": [
+            "poisson",
+            "appointments"
+          ],
+          "title": "Arrival Pattern",
+          "type": "string"
+        },
+        "closure": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Closure"
+        },
+        "customers": {
+          "exclusiveMinimum": 0,
+          "title": "Customers",
+          "type": "integer"
+        },
+        "mean_service_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Mean Service Minutes",
+          "type": "number"
+        },
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "operating_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Operating Minutes",
+          "type": "number"
+        },
+        "service_cv": {
+          "minimum": 0,
+          "title": "Service Cv",
+          "type": "number"
+        }
+      },
+      "required": [
+        "name",
+        "customers",
+        "operating_minutes",
+        "mean_service_minutes",
+        "service_cv",
+        "arrival_pattern"
+      ],
+      "title": "DMVScenario",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "after": {
+      "$ref": "#/$defs/DMVScenario"
+    },
+    "after_seed": {
+      "minimum": 0,
+      "title": "After Seed",
+      "type": "integer"
+    },
+    "before": {
+      "$ref": "#/$defs/DMVScenario"
+    },
+    "before_seed": {
+      "minimum": 0,
+      "title": "Before Seed",
+      "type": "integer"
+    },
+    "days": {
+      "exclusiveMinimum": 0,
+      "title": "Days",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "days",
+    "before_seed",
+    "after_seed",
+    "before",
+    "after"
+  ],
+  "title": "DMVConfig",
+  "type": "object"
+}

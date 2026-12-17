@@ -43,6 +43,12 @@ jobs:
       - name: Check architecture
         run: uv run --locked tach check
 
+      - name: Check generated contract schemas
+        run: uv run --locked python -m mpi_white_belt_data.contracts --check
+
+      - name: Validate selected evidence
+        run: uv run --locked --extra validation mpi-white-belt-data validate washnfold
+
       - name: Test
         run: uv run --locked --extra generation pytest
 
